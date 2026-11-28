@@ -184,12 +184,12 @@ the flow inside it, and "in English" means that flow's copy derived by `manual-s
 | `kalenteri` | Calendar, a week in use | `capture-kalenteri-busy.sh`, the `busy-week` step, as Veera's account | Three days of the week: free slots marked *Treffivaraus* in coral with their sparkles, the phone's own events hatched beside them, the yellow density shading, the ⋮ and (i) buttons, the tab bar. Drawn on `nain-se-toimii` |
 | `kalenteri-en` | Calendar, a week in use, English | the same step in English | The same week in English. Drawn on `/en` in place of `kalenteri` |
 | `story` | Story test, first question | `screenshotStory.yaml` | The wordmark on the yellow onboarding ground, the progress bar's five sections (*Profiili*, *Persoonallisuus*, *Toiveet*, *Paikat*, *Ajat*), the first scene in italic quotation marks and its options as cards with one picked, `Jatka`. Drawn on no page; the print kit's element library places it (`tools/print-kit/build.py`) |
-| `keskusta` | None: a map of central Helsinki, in the front page's safety card | `scripts/map/render.mjs` renders `scripts/map/map.html` (OpenFreeMap's positron tiles, labels off, recoloured to the site's grounds) and prints where each venue falls; the pins are HTML at those positions in `SafetyMap.astro` | The streets round Esplanadi and five catalogue venues pinned over it. Goes stale when a venue leaves `treffit-backend`'s `venues/catalogue.py` or moves: re-render and copy the printed positions. Credited *© OpenStreetMap* on the page |
-| `candidate-arttu` | Candidates, one card | By hand, see *Cards cut out of the app* below; `src/assets/cards/fi/` and `en/` | Arttu, 20, with the verified badge on his photo, his times and places, `Ehdota!` / `Send invite`. Left of the fan in the front page's quality card |
+| `keskusta` | None: a map of central Helsinki, in the front page's safety card | `scripts/map/render.mjs` renders `scripts/map/map.html` (OpenFreeMap's positron tiles, labels off, recoloured to the site's grounds) and prints where each venue falls; the pins are HTML at those positions in `SafetyMap.astro` | The streets round the railway station, Kaisaniemi and Töölönlahti, and five catalogue venues pinned over it: Kaisaniemen kasvitieteellinen puutarha, Oodi, Kiasma, Oluthuone Kaisla and Roasberg Mikonkatu. Goes stale when a venue leaves `treffit-backend`'s `venues/catalogue.py` or moves: re-render and copy the printed positions. Credited *© OpenStreetMap* on the page |
+| `candidate-arttu` | Candidates, one card | By hand, see *Cards cut out of the app* below; `src/assets/cards/fi/` and `en/` | Arttu, 20, with the verified badge on his photo, his times and places with their price chips (*Ilmainen* / *Free*, *~10 €*), `Ehdota!` / `Send invite`. Left of the fan in the front page's quality card. **Shows times**, 29.11.–1.12.2026 |
 | `candidate-veeti` | Candidates, one card | By hand, see *Cards cut out of the app* below; `src/assets/cards/fi/` and `en/` | Veeti, 19, the same. In the middle of the fan, on top, and beside the first card on `turvallisuus` |
 | `candidate-veera` | Candidates, one card | By hand, see *Cards cut out of the app* below; `src/assets/cards/fi/` and `en/` | Veera, 24, the same. Right of the fan |
-| `date-riikka` | An agreed date's page, its date card | By hand, see *Cards cut out of the app* below; `src/assets/cards/fi/` and `en/` | Riikka, 32, the badge after her age, Café Aalto, `pe 27.11. klo 17.00` / `Fri 27 Nov at 17:00`. Over the top of the front page's map, a line to Café Aalto's pin. **Shows a date**, which reads as past after 27 November 2026 |
-| `date-henri` | An agreed date's page, its date card | By hand, see *Cards cut out of the app* below; `src/assets/cards/fi/` and `en/` | Henri, 26, the badge, Esplanadin puisto, `la 28.11. klo 13.00` / `Sat 28 Nov at 13:00`. Over the bottom of the map, a line to Esplanadin puisto's pin. Shows a date, as above |
+| `date-riikka` | An agreed date's page, its date card | By hand, see *Cards cut out of the app* below; `src/assets/cards/fi/` and `en/` | Riikka, 32, the badge after her age, Kaisaniemen kasvitieteellinen puutarha, `la 12.12. klo 13.00` / `Sat 12 Dec at 13:00`. Over the top of the front page's map, a line to the garden's pin. **Shows a date**, which reads as past after 12 December 2026 |
+| `date-henri` | An agreed date's page, its date card | By hand, see *Cards cut out of the app* below; `src/assets/cards/fi/` and `en/` | Henri, 26, the badge, Roasberg Mikonkatu, `pe 11.12. klo 17.00` / `Fri 11 Dec at 17:00`. Over the bottom of the map, a line to Roasberg Mikonkatu's pin. Shows a date, as above |
 | `asetukset` | Settings, Safety open | `screenshots.yaml`, launched `asReleased` so no tester-only row is drawn | The accordion's sections with their icons and round chevrons, Safety open with its whole explanation, the trusted-contact field and its save button, the tab bar. The most copy of any picture here, so it goes stale on wording as well as on layout |
 | `asetukset-en` | Settings, Safety open, English | `screenshots.yaml` in English | The same section in English, `Save number`. Drawn on `/en` in place of `asetukset` |
 | `hero-cutout-fi` | Home, populated, **inside a photograph, cut out** | `screens/treffit.png` composited by `scripts/photos/hero.py fi`, cut out by `scripts/photos/cutout.py` | Everything `treffit` shows, both Android bars included (the phone in the photo is an Android), bent round the phone's curved edges; the hand and phone only, transparent, on the page's coral disc, which clips the hand and arm; `hero-cutout-phone.png`, a mask of the same size, lets the phone and the fingers gripping it stand over the disc's edge, each by its own contour; the disc's circle is baked into both, so the page's geometry and `scripts/photos/cutout.py` change together. A reshoot of `treffit` reaches the page only through this composite |
@@ -226,14 +226,20 @@ yet; this is how they were made, so they can be made again when the cards change
 
 1. **A stack of its own.** `treffit-backend` at main in a compose project with
    its own name and port (not the shared `treffit_*` on 8000), seeded with
-   `seed_admin`, `mockdata`, `seed_venues` and `timeslots`, and
+   `seed_admin`, `mockdata`, `seed_venues`, `seed_date_areas` and `timeslots`, and
    `TESTER_TOOLS_ENABLED=1`. The cast's photos go into the media root
    (`test/*.jpg` to `assets/users/`).
-2. **The data.** `scripts/cards/scenario.py`, run with `manage.py shell` and
-   `SCENARIO=verify`, marks the whole cast verified, so any platter shows three
-   badges; `SCENARIO=dates` forces two agreed dates for Vieno (`+358021535858`, the
-   platter flows' account): Riikka at Café Aalto on Friday at 17 and Henri at
-   Esplanadin puisto on Saturday at 13. Their venues are two of the map's pins.
+2. **The data.** `scripts/cards/scenario.py`, run with `manage.py shell`, once per
+   `SCENARIO`, in this order: `catalogue` deletes the fixture's five venues, which
+   `seed_venues` keeps where DEBUG is on, so the cards show the catalogue alone as
+   production does; `verify` marks the whole cast verified, so any platter shows
+   three badges; `platter` stages Arttu, Veeti and Veera as Vieno's
+   (`+358021535858`, the platter flows' account) platter, each card with what the
+   real funnel offers that pair; `dates` forces two agreed dates for Vieno: Riikka
+   at Kaisaniemen kasvitieteellinen puutarha on Saturday 12 December at 13 and
+   Henri at Roasberg Mikonkatu on Friday 11 December at 17. Their venues are two of
+   the map's pins. `lang-en` (or `lang-fi`) sets Vieno's language. A held platter
+   opens from the home screen's *Viimeistele kutsu* without a draw.
 3. **The device.** `pilke-app` main on an iPhone 17 Pro Max simulator (3x, 1320 x
    2868), a development build on Metro, signed in as Vieno with the `authToken`
    launch argument. The language is switched in Asetukset, *Sovelluksen kieli*.

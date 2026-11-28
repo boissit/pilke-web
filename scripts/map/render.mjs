@@ -1,5 +1,5 @@
 import { chromium } from 'playwright-core';
-const exe = `${process.env.HOME}/Library/Caches/ms-playwright/chromium-1248/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing`;
+const exe = process.env.CHROME || `${process.env.HOME}/Library/Caches/ms-playwright/chromium-1255/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing`;
 const b = await chromium.launch({ executablePath: exe, args: ['--use-gl=angle','--enable-unsafe-swiftshader'] });
 const p = await (await b.newContext({ viewport: { width: 900, height: 700 }, deviceScaleFactor: 2 })).newPage();
 p.on('console', m => console.log('console', m.text()));

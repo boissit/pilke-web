@@ -175,12 +175,12 @@
   en: 'Three match cards fanned out: Arttu, Veeti and Veera, each with the verified badge.'
 
 'pitch.safety.dates.alt':
-  fi: 'Kaksi sovittua treffiä: Riikka, 32, Café Aallossa perjantaina ja Henri, 26, Esplanadin puistossa lauantaina. Kummallakin on tunnistusmerkki, ja molemmat paikat näkyvät kartalla.'
-  en: 'Two agreed dates: Riikka, 32, at Café Aalto on Friday and Henri, 26, at Esplanadin puisto on Saturday. Both have the verified badge, and both places are on the map.'
+  fi: 'Kaksi sovittua treffiä: Riikka, 32, Kaisaniemen kasvitieteellisessä puutarhassa lauantaina ja Henri, 26, Roasbergissa Mikonkadulla perjantaina. Kummallakin on tunnistusmerkki, ja molemmat paikat näkyvät kartalla.'
+  en: 'Two agreed dates: Riikka, 32, at Kaisaniemen kasvitieteellinen puutarha on Saturday and Henri, 26, at Roasberg Mikonkatu on Friday. Both have the verified badge, and both places are on the map.'
 
 'pitch.safety.map.alt':
-  fi: 'Helsingin keskustan kartta, jossa on viisi treffipaikkaa: Kaffecentralen, Ateljée Bar, Café Aalto, Karl Fazer Café ja Esplanadin puisto.'
-  en: 'A map of central Helsinki with five date venues: Kaffecentralen, Ateljée Bar, Café Aalto, Karl Fazer Café and Esplanadin puisto.'
+  fi: 'Helsingin keskustan kartta, jossa on viisi treffipaikkaa: Kaisaniemen kasvitieteellinen puutarha, Oodi, Kiasma, Oluthuone Kaisla ja Roasberg Mikonkatu.'
+  en: 'A map of central Helsinki with five date venues: Kaisaniemen kasvitieteellinen puutarha, Oodi, Kiasma, Oluthuone Kaisla and Roasberg Mikonkatu.'
 
 'pitch.safety.map.credit':
   fi: '© OpenStreetMapin tekijät'

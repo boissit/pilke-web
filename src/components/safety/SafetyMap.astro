@@ -31,11 +31,11 @@ const t = useTranslations(lang);
 // In percent of `keskusta.png`, from `scripts/map/render.mjs`. `date` marks the two
 // venues the dates are at: their cards name them, so their pins carry no label.
 const pins = [
-  { name: 'Kaffecentralen', x: 16.91, y: 51.13 },
-  { name: 'Ateljée Bar', x: 43.03, y: 48.87 },
-  { name: 'Café Aalto', x: 65.24, y: 44.37, date: true },
-  { name: 'Karl Fazer Café', x: 82.66, y: 41, above: true },
-  { name: 'Esplanadin puisto', x: 82.22, y: 52.25, date: true },
+  { name: 'Kaisaniemen kasvitieteellinen puutarha', x: 59.91, y: 26.53, date: true },
+  { name: 'Oodi', x: 31.63, y: 41.1 },
+  { name: 'Kiasma', x: 27.09, y: 59.09 },
+  { name: 'Oluthuone Kaisla', x: 64.96, y: 60.36, above: true },
+  { name: 'Roasberg Mikonkatu', x: 59.39, y: 74.19, date: true },
 ];
 
 const cards = cardsFor(lang);
@@ -84,8 +84,8 @@ const points = [
 
         {/* Ink lines from each card to its pin, in the map's own percentages. */}
         <svg class="links" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-          <line x1="44" y1="9" x2="64.4" y2="37.5" />
-          <line x1="76" y1="91" x2="82.2" y2="53.5" />
+          <line x1="44" y1="6" x2="56.6" y2="20" />
+          <line x1="66" y1="93" x2="59.4" y2="75.6" />
         </svg>
         <div class="dates" role="img" aria-label={t('pitch.safety.dates.alt')}>
           <Image src={cards.riikka} alt="" width={680} densities={[1, 2]} class="date riikka" loading="lazy" />
@@ -209,8 +209,7 @@ const points = [
     background: var(--surface);
   }
 
-  /* At the top, where the dates never cover it. */
-  /* Karl Fazer Café stands just above Esplanadin puisto's pin, so its name goes
+  /* Oluthuone Kaisla stands just above Roasberg Mikonkatu's pin, so its name goes
      over its own pin rather than under it. */
   .label.above {
     top: auto;
@@ -269,8 +268,8 @@ const points = [
 
   /*
     Room for the composition: each card over the map's edge nearest its pin, Riikka
-    across the top left towards Café Aalto, Henri across the bottom right below
-    Esplanadin puisto, with the ink lines drawn to the pins. The stage pads above
+    across the top left towards Kaisaniemen kasvitieteellinen puutarha, Henri across
+    the bottom right below Roasberg Mikonkatu, with the ink lines drawn to the pins. The stage pads above
     and below for the part of each card that stands off the map.
   */
   @container (min-width: 34rem) {
