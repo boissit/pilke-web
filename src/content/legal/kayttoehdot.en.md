@@ -222,3 +222,26 @@ that does not settle the matter, you can take it to the Consumer Disputes Board
 ([kuluttajariita.fi](https://www.kuluttajariita.fi/en/)) or to a district court. As a consumer
 you can bring proceedings in the district court where you live. Advice is available from
 consumer advisory services ([kkv.fi](https://www.kkv.fi/en/consumer-advice/)).
+
+## 15. Reporting illegal content
+
+Anyone can tell us about illegal content on Pilke, including people who do not have a
+Pilke account. Send your notice to **contact@pilke.app** and include
+
+- which content it is and where it appears, for example the user's preferred name and a
+  description of the photo;
+- why you believe it is illegal;
+- your name and email address;
+- a statement that, to the best of your knowledge, the information is accurate.
+
+You do not need to give your name or email address if the notice concerns child sexual
+abuse.
+
+We will confirm that we have received your notice and then tell you what we decided. Notices
+are handled by a member of Pilke's staff. If we remove content or restrict an account because
+of a notice, we tell the user concerned what we did and why. They can ask for the decision to
+be looked at again as set out in section 8.
+
+The same address is our single point of contact under the Digital Services Act (EU)
+2022/2065, both for authorities, the European Commission and Digital Services Coordinators
+(Article 11) and for users (Article 12). You can write to us in Finnish or English.

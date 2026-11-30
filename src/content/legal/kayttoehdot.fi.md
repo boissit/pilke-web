@@ -225,3 +225,26 @@ osoitteeseen. Jos asia ei ratkea, voit saattaa sen kuluttajariitalautakunnan
 ([kuluttajariita.fi](https://www.kuluttajariita.fi/)) tai käräjäoikeuden käsiteltäväksi.
 Kuluttajana voit nostaa kanteen kotipaikkasi käräjäoikeudessa. Neuvoja saat
 kuluttajaneuvonnasta ([kkv.fi/kuluttajaneuvonta](https://www.kkv.fi/kuluttajaneuvonta/)).
+
+## 15. Laittomasta sisällöstä ilmoittaminen
+
+Kuka tahansa voi ilmoittaa meille Pilkkeessä olevasta laittomasta sisällöstä, myös ilman
+Pilke-tiliä. Lähetä ilmoitus osoitteeseen **contact@pilke.app** ja kerro siinä
+
+- mikä sisältö on kyseessä ja missä se näkyy, esimerkiksi käyttäjän kutsumanimi ja
+  kuvaus kuvasta
+- miksi pidät sisältöä laittomana
+- nimesi ja sähköpostiosoitteesi
+- että tiedot ovat parhaan tietosi mukaan oikein.
+
+Nimeä ja sähköpostiosoitetta ei tarvita, jos ilmoitus koskee lapsen seksuaalista
+hyväksikäyttöä.
+
+Kerromme, että ilmoitus on tullut perille, ja sen jälkeen, mitä päätimme. Ilmoitukset
+käsittelee Pilkkeen työntekijä. Jos poistamme sisältöä tai rajoitamme tiliä ilmoituksen
+vuoksi, kerromme käyttäjälle, jota päätös koskee, mitä teimme ja miksi. Hän voi pyytää
+päätöksen uudelleenarviointia luvussa 8 kerrotulla tavalla.
+
+Sama osoite on digipalvelusäädöksen (EU) 2022/2065 mukainen yhteyspiste sekä
+viranomaisille, Euroopan komissiolle ja digipalvelujen koordinaattoreille (11 artikla) että
+käyttäjille (12 artikla). Meille voi kirjoittaa suomeksi tai englanniksi.
