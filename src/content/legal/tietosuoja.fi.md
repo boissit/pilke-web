@@ -175,7 +175,8 @@ se, ettei palautetta ole annettu.
 Vastaus on lopullinen: sitä ei voi muuttaa eikä perua sen jälkeen, kun olet lähettänyt
 palautteen. Jos teet samassa palautteessa toisesta turvallisuusilmoituksen, numeroita ei
 vaihdeta, vaikka molemmat olisitte sitä pyytäneet. Ilmoituksen voi tehdä vain siinä
-samassa palautteessa, ei jälkikäteen.
+samassa palautteessa, ei jälkikäteen. Numeroita ei vaihdeta myöskään, jos jompikumpi on
+estänyt toisen ennen vaihtoa.
 
 ### Laite ja ilmoitukset
 
@@ -210,22 +211,47 @@ vaihtoehdon; vapaata tekstiä niihin ei voi kirjoittaa.
 ### Turvallisuustiedot
 
 Käsittelemme turvallisuusilmoituksen, siihen valitut vaihtoehdot ja sen vapaan tekstin,
-käytösilmoituksen, ilmoituksen siitä, ettei toinen osapuoli saapunut treffeille,
+käytösilmoituksen, ilmiannon, ilmoituksen siitä, ettei toinen osapuoli saapunut treffeille,
 merkinnän turvapainikkeen painalluksesta ja sen, kenelle viesti lähti, sekä
-merkinnän siitä, että teitä ei turvallisuusilmoituksen jälkeen enää ehdoteta toisillenne.
+merkinnän siitä, että teitä ei turvallisuusilmoituksen tai eston jälkeen enää ehdoteta
+toisillenne.
 
 Käytösilmoituksen teet vain, jos haluat: treffien palautteessa voit kertoa Pilkkeen
 henkilöstölle treffiparisi käytöksestä. Tallennamme, kuka ilmoituksen teki ja kenestä,
 mitä treffejä se koskee, valitsemasi vaihtoehdot, vapaan tekstin, jos kirjoitit sitä, ja
 sen, missä vaiheessa ilmoituksen käsittely on. Ilmoituksen näkee vain Pilkkeen henkilöstö.
 
+Ilmiannon tai eston voit tehdä sovelluksessa linkistä Ilmianna tai estä, joka on ehdokkaan
+koko näkymässä, kutsussa ja sovittujen treffien sivulla. Ilmiannosta tallennamme, kuka sen
+teki ja kenestä, valitsemasi vaihtoehdon, vapaan tekstin, jos kirjoitit sitä, missä
+ilmianto tehtiin (ehdokas, kutsu tai treffit) ja missä vaiheessa sen käsittely on.
+Ilmiannon näkevät vain Pilkkeen ylläpitäjät. Estosta tallennamme merkinnän siitä, että teitä
+ei enää ehdoteta toisillenne, ja sen, mistä kutsusta tai treffeistä esto tehtiin. Toinen ei
+saa tietää ilmiannosta eikä estosta. Jos teillä oli avoin kutsu tai sovitut treffit, hän saa
+saman ilmoituksen kuin mistä tahansa hylkäyksestä tai perumisesta.
+
 Jos kerrot treffien palautteessa, ettei treffiparisi tullut paikalle, tallennamme sen
 ilmoituksena saapumatta jättämisestä. Sen näkee vain Pilkkeen henkilöstö, eikä toinen
 osapuoli näe sitä koskaan. Siitä ei seuraa rajoitusta: rajoitus seuraa vain ilmoituksesta,
 joka tehdään treffien aikana treffipaikalla (luku 10).
 
-Turvallisuus- ja käytösilmoitus ovat palvelun ainoat kohdat, joihin voi kirjoittaa vapaata
-tekstiä toisesta ihmisestä. Kirjoita niihin vain se, mitä on tapahtunut.
+Turvallisuus- ja käytösilmoitus sekä ilmianto ovat palvelun ainoat kohdat, joihin voi
+kirjoittaa vapaata tekstiä toisesta ihmisestä. Kirjoita niihin vain se, mitä on tapahtunut.
+
+### Kuvien ja kutsumanimien tarkistus
+
+Tarkistamme profiilikuvat ja kutsumanimet automaattisesti, jotta palvelussa ei näy
+seksuaalista tai loukkaavaa sisältöä. Kuvat tarkistamme omilla palvelimillamme avoimilla
+malleilla, joita ajamme itse. Kuva ei lähde tarkistusta varten palvelimiltamme mihinkään.
+Kutsumanimen vertaamme sanalistaan, kun tallennat sen.
+
+Jos tarkistus merkitsee kuvan tai kutsumanimen, Pilkkeen ylläpitäjä katsoo sen. Selvästi
+seksuaalisen kuvan piilotamme muilta käyttäjiltä siihen asti. Selvästi loukkaavaa
+kutsumanimeä ei voi tallentaa.
+
+Ylläpitäjä voi poistaa kuvan tai kutsumanimen, joka on käyttöehtojen vastainen. Kerromme
+poistosta sinulle, ja voit lisätä tilalle uuden. Tarkistuksesta tallennamme, mitä se
+merkitsi ja miksi, mallien antamat pisteet sekä ylläpitäjän päätöksen ja sen ajankohdan.
 
 ### Mitä emme kerää
 
@@ -303,6 +329,8 @@ kerrota kenellekään. Luvussa 2 kerromme, miten tämä kysymys toimii.
 | Tunniste ja tieto vahvistuksesta sen jälkeen, kun olet perunut tunnistuksen: yksi tili ihmistä kohden ja porttikiellot | Oikeutettu etu — muiden käyttäjien turvallisuus |
 | Estolista: turvallisuussyistä suljettujen ja alaikäisten tunnisteet | Oikeutettu etu — muiden käyttäjien turvallisuus |
 | Turvallisuus: ilmoitukset, merkintä siitä, ettei teitä ehdoteta toisillenne turvallisuusilmoituksen jälkeen, turvapainike ja rajoitukset | Oikeutettu etu — käyttäjien turvallisuus |
+| Ilmiannot ja estot | Oikeutettu etu — käyttäjien turvallisuus |
+| Kuvien ja kutsumanimien tarkistus sekä käyttöehtojen vastaisen kuvan tai nimen poistaminen | Oikeutettu etu — käyttäjien turvallisuus ja palvelun asianmukainen käyttö |
 | Luotetun henkilön puhelinnumero | Oikeutettu etu — käyttäjän turvallisuus |
 | Kirjautumisen suojaus: koodien rajoitukset, asennustunnisteen tiiviste ja IP-osoite | Oikeutettu etu — tilien suojaaminen |
 | Käyttäjätuki ja väärinkäytösten selvitys | Oikeutettu etu — palvelun asianmukainen käyttö |
@@ -323,7 +351,8 @@ kumoa jo tehtyä luovutusta: lähetettyä numeroa ei saa pois toisen puhelimesta
 Vaihtoa ei siis voi pysäyttää jälkikäteen. Ennen vaihtoa sen pysäyttää
 turvallisuusilmoitus — kun jompikumpi teistä on tehnyt toisesta turvallisuusilmoituksen,
 numeroita ei vaihdeta, vaikka molemmat olisivat niin valinneet — mutta ilmoituksen voi
-tehdä vain treffien palautteessa, ei myöhemmin. Kun numerot on vaihdettu, voit poistaa tilisi: numerosi katoaa toisen
+tehdä vain treffien palautteessa, ei myöhemmin. Vaihdon pysäyttää myös esto, jos jompikumpi
+tekee sen ennen vaihtoa. Kun numerot on vaihdettu, voit poistaa tilisi: numerosi katoaa toisen
 sovelluksesta.
 
 Sukupuolestasi ja siitä, keitä haluat tavata, voi ilmetä seksuaalinen suuntautumisesi, ja
@@ -348,7 +377,7 @@ Ilman suostumusta emme käsittele sukupuoltasi, sitä keitä haluat tavata, emme
 oletko avoin monisuhteisuudelle, ja ehdotamme sinulle treffipareja muiden sellaisten
 käyttäjien joukosta, jotka eivät myöskään ole antaneet suostumusta.
 
-Turvallisuus- ja käytösilmoituksen vapaa teksti voi kuvata tekoja, jotka ovat rikoksia. Käsittelemme
+Turvallisuus- ja käytösilmoituksen sekä ilmiannon vapaa teksti voi kuvata tekoja, jotka ovat rikoksia. Käsittelemme
 tällaista tietoa vain käyttäjien suojaamiseksi ja tarvittaessa oikeudellisen vaateen
 esittämiseksi tai siihen vastaamiseksi.
 
@@ -374,7 +403,7 @@ punninnasta selvityksen luvun 1 osoitteesta.
 | Didit Identity Spain, S.L. (Espanja) | Jos vahvistat henkilöllisyytesi: nimesi, syntymäaikasi ja henkilötunnuksesi tunnistautumisen ajan. Tietojemme mukaan Didit välittää tunnistautumisen Idura ApS:n (Tanska, entinen Criipto) tunnistusvälityspalvelun ja Telia Finland Oyj:n (Suomi) tunnistuksen välityspalvelun kautta pankkiin tai mobiilivarmenteen tarjoajalle. Didit käyttää omia [alihankkijoitaan](https://didit.me/terms/sub-processors/) (luku 2). |
 | GatewayAPI (Tanska) | Puhelinnumeron ja viestin sisällön, kun lähetämme kirjautumiskoodin tai turvaviestin. |
 | OpenFreeMap (Hyperknot Software Kft., Unkari) | Laitteesi IP-osoitteen ja sen, mitä karttaruutuja se pyytää. Pyyntö lähtee laitteeltasi, ei palvelimeltamme. Palvelun oman selosteen mukaan se ei tallenna IP-osoitteita. |
-| Pilkkeen henkilöstö | Sen, mitä ylläpitonäkymä näyttää, kun se on tarpeen käyttäjätuen tai turvallisuus- tai käytösilmoituksen käsittelyn vuoksi. Jaettuja sijainteja ylläpitonäkymä ei näytä. |
+| Pilkkeen henkilöstö | Sen, mitä ylläpitonäkymä näyttää, kun se on tarpeen käyttäjätuen, turvallisuus- tai käytösilmoituksen tai ilmiannon käsittelyn tai kuvien ja kutsumanimien tarkistuksen vuoksi. Jaettuja sijainteja ylläpitonäkymä ei näytä. |
 | Google Play | Sen, mitä sovelluskauppa saa sovelluksen jakelijana. |
 
 Emme myy tietojasi emmekä luovuta niitä markkinointiin.
@@ -423,8 +452,9 @@ Suomessa.
 | Kirjautumiskoodit. Jos koodia pyydetään numeroon, jolla ei ole tiliä, tallennamme numerosta vain tiivisteen. | Koodi vanhenee viidessä minuutissa, ja se poistetaan viimeistään seuraavana päivänä. |
 | Kesken jääneen rekisteröitymisen sähköpostiosoite ja merkintä hyväksytyistä ehdoista | Enintään kaksi vuorokautta, jos numeroa ei vahvisteta. Kun numero vahvistetaan, tiedot siirtyvät tilille. |
 | Palaute, jonka lähetät meille sovelluksesta, ja sovelluksen versio | Tilin ajan; poistetaan tilin mukana. Palautteesta lähtee kopio Pilkkeen tuen sähköpostiin, josta se poistetaan 12 kuukauden kuluessa. |
-| Turvallisuus- ja käytösilmoitukset, niiden vapaa teksti ja merkinnät turvapainikkeen painalluksista | 5 vuotta ilmoituksesta. |
-| Merkintä siitä, että teitä ei turvallisuusilmoituksen jälkeen enää ehdoteta toisillenne | Toistaiseksi. Se ei poistu ajan kuluessa eikä sillä, että jompikumpi poistaa tilinsä. |
+| Turvallisuus- ja käytösilmoitukset, ilmiannot, niiden vapaa teksti ja merkinnät turvapainikkeen painalluksista | 5 vuotta ilmoituksesta. |
+| Kuvien ja kutsumanimien tarkistuksen merkinnät ja ylläpitäjien päätökset | 12 kuukautta päätöksestä. Käsittelemättömät merkinnät säilyvät, kunnes ne on käsitelty. Poistetaan tilin mukana. |
+| Merkintä siitä, että teitä ei turvallisuusilmoituksen tai eston jälkeen enää ehdoteta toisillenne | Toistaiseksi. Se ei poistu ajan kuluessa eikä sillä, että jompikumpi poistaa tilinsä. |
 | Merkintä siitä, minkä version ehdoista olet hyväksynyt ja milloin kuittasit treffipalautteen käytön | Niin kauan kuin voimme joutua osoittamaan, mihin käsittely on perustunut. |
 
 Poistamme tiedot tai muutamme ne tunnistamattomiksi määräajan päätyttyä. Jos meillä on
@@ -460,8 +490,8 @@ Kaksi ryhmää jää:
   annetut palautteet ja ilmoitukset saapumatta jättämisestä. Toinen osapuoli näkee sinun
   tilallasi merkinnän *Joku*.
 - **Turvallisuuspäätökset, joita lähteminen ei kumoa.** Turvallisuus- ja
-  käytösilmoitukset sekä merkintä siitä, että teitä ei turvallisuusilmoituksen jälkeen
-  enää ehdoteta toisillenne.
+  käytösilmoitukset, ilmiannot sekä merkintä siitä, että teitä ei turvallisuusilmoituksen
+  tai eston jälkeen enää ehdoteta toisillenne.
 
 Molempia säilytetään luvun 8 mukaisen ajan, ja nimesi ei ole niissä enää kiinni.
 
@@ -532,6 +562,14 @@ ettei hän tullut paikalle tai että hänen kuvansa antoivat erilaisen kuvan, Pi
 henkilöstö saa siitä tiedon. Asian käy läpi ihminen, eikä tieto itsessään johda mihinkään
 automaattisesti.
 
+Kuvien ja kutsumanimien tarkistus on automaattinen, ja se tekee itse kaksi asiaa: piilottaa
+selvästi seksuaalisen kuvan muilta, kunnes ylläpitäjä on katsonut sen, ja hylkää selvästi
+loukkaavan kutsumanimen, kun yrität tallentaa sen. Kaikki muu, minkä tarkistus merkitsee,
+näkyy edelleen, kunnes ylläpitäjä on katsonut sen. Kuvan tai kutsumanimen poistaa aina
+ihminen. Kun sinulla ei ole muille näkyvää kuvaa ja omaa kutsumanimeä, et voi etsiä
+treffejä etkä näy muiden ehdokkaissa. Voit pyytää, että päätöksen käy läpi ihminen,
+kirjoittamalla luvun 1 osoitteeseen.
+
 Henkilöllisyyden vahvistuksessa automaattisia ovat yhden tilin sääntö, estolista ja
 ikäraja: vahvistus ei onnistu, jos henkilöllisyys on estolistalla, ja rekisteröityminen
 päättyy ja tili poistetaan, jos olet alle 18-vuotias. Voit pyytää, että päätöksen käy läpi ihminen,
@@ -567,8 +605,8 @@ perusteella (luku 5), ja ne poistuvat tilin mukana. Vastausta siihen,
 haluatko tavata uudelleen, ei sen sijaan voi perua: jos numerot on jo vaihdettu, peruminen
 ei saa niitä takaisin. Luvussa 5 kerromme, mitä peruminen tässä tilanteessa tarkoittaa.
 
-Jos joku toinen käyttäjä on tehnyt sinusta turvallisuus- tai käytösilmoituksen, et näe
-sen sisältöä.
+Jos joku toinen käyttäjä on tehnyt sinusta turvallisuus- tai käytösilmoituksen tai
+ilmiannon, et näe sen sisältöä.
 Muuten ilmoituksen tekijä olisi tunnistettavissa ja ilmoituksen tekeminen kävisi
 mahdottomaksi. Voit silti pyytää, että selvitämme, käsittelemmekö sinusta tällaista
 tietoa.

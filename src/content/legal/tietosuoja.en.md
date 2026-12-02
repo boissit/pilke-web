@@ -169,7 +169,8 @@ having given feedback at all.
 The answer is final: it cannot be changed or taken back once you have submitted your
 feedback. If you file a safety report about the other person in the same feedback, no
 numbers are exchanged, even if you both asked for it. A report can only be filed in that
-same feedback, not afterwards.
+same feedback, not afterwards. Nor are numbers exchanged if either of you has blocked the
+other before the exchange.
 
 ### Device and notifications
 
@@ -201,21 +202,46 @@ free text in them.
 ### Safety records
 
 We process a safety report, the options chosen in it and its free text, a conduct report,
-a report that the other person did not turn up, a record that you pressed the Safety button
-and who the message went to, and the record that, after a safety report, the two of you are never suggested to each other again.
+an in-app report, a report that the other person did not turn up, a record that you pressed
+the Safety button and who the message went to, and the record that, after a safety report
+or a block, the two of you are never suggested to each other again.
 
 A conduct report is filed only if you choose to: in the feedback after a date you can tell
 Pilke staff how the person you met behaved. We store who filed it and about whom, which date
 it concerns, the options you chose, any free text you wrote, and how far its handling has
 got. Only Pilke staff can see it.
 
+You can report or block someone in the app with the Report or block link, on a match's full
+profile, on an invite and on an upcoming date. For a report we store who filed it and about
+whom, the option you chose, any free text you wrote, where it was filed (a match, an invite
+or a date) and how far its handling has got. Only Pilke staff can see it. For a block we
+store the record that the two of you are not suggested to each other again, and which
+invite or date it was made from. The other person is not told about a report or a block. If
+you had an open invite or an upcoming date, they are told the same as for any decline or
+cancellation.
+
 If you say in the feedback after a date that the other person did not turn up, we store it
 as a no-show report. Only Pilke staff can see it, and the other person never sees it. It
 brings no restriction: a restriction follows only from a report made during the date, at the
 venue (section 10).
 
-Safety and conduct reports are the only places in the service where free text can be written
-about another person. Write down only what happened.
+Safety reports, conduct reports and in-app reports are the only places in the service where
+free text can be written about another person. Write down only what happened.
+
+### Checking photos and preferred names
+
+We check profile photos and preferred names automatically, so that nothing sexual or
+offensive appears in the service. Photos are checked on our own servers, by open models we
+run ourselves, and no photo leaves our servers to be checked. A preferred name is compared
+against a word list when you save it.
+
+If the check flags a photo or a name, a member of Pilke staff looks at it. Until then, we
+hide a clearly explicit photo from other users. A clearly offensive preferred name cannot be
+saved.
+
+Our staff can remove a photo or a preferred name that breaks the terms. We tell you when we
+do, and you can add a new one. For each check we store what was flagged and why, the scores
+the models gave, and the staff decision and when it was made.
 
 ### What we do not collect
 
@@ -292,6 +318,8 @@ to nobody. Section 2 says how that question works.
 | The code and the record of verification after you cancel the verification: one account per person, and bans | Legitimate interest — the safety of other users |
 | The blocklist: the codes of people banned for safety reasons and of under 18s | Legitimate interest — the safety of other users |
 | Safety: reports, the record that two people are not suggested to each other after a safety report, the Safety button and restrictions | Legitimate interest — the safety of our users |
+| In-app reports and blocks | Legitimate interest — the safety of our users |
+| Checking photos and preferred names, and removing a photo or name that breaks the terms | Legitimate interest — the safety of our users and proper use of the service |
 | Your safety contact's phone number | Legitimate interest — the user's safety |
 | Sign-in security: limits on login codes, the hashed install ID and the IP address | Legitimate interest — protecting accounts |
 | Support and investigating misuse | Legitimate interest — proper use of the service |
@@ -312,7 +340,8 @@ person's phone.
 
 So an exchange cannot be stopped afterwards. Before it happens, a safety report stops it
 — once one of you has filed a safety report about the other, no numbers are exchanged, even
-if both of you chose to — but a report can only be filed in the feedback for that date, not later. Once
+if both of you chose to — but a report can only be filed in the feedback for that date, not later. A block stops it
+too, if either of you makes one before the exchange. Once
 the numbers have been exchanged you can delete your account: your number disappears from
 the other person's app.
 
@@ -338,7 +367,7 @@ Without the consent we don’t process your gender, who you want to meet or whet
 open to non-monogamy, and we suggest dates to you from among other users who haven’t given
 the consent either.
 
-The free text of a safety or conduct report may describe acts that are criminal offences. We process
+The free text of a safety report, a conduct report or an in-app report may describe acts that are criminal offences. We process
 such data only to protect users and, where necessary, to bring or answer a legal claim.
 
 When you cancel the verification, the code stays with your account, because without it the
@@ -362,7 +391,7 @@ You can ask us for an account of that assessment at the address in section 1.
 | Didit Identity Spain, S.L. (Spain) | If you verify your identity: your name, date of birth and personal identity code, while you sign in. As far as we know, Didit routes the sign-in to your bank or mobile certificate provider through the identification broker Idura ApS (Denmark, formerly Criipto) and Telia Finland Oyj's (Finland) identification broker service. Didit uses its own [sub-processors](https://didit.me/terms/sub-processors/) (section 2). |
 | GatewayAPI (Denmark) | The recipient's phone number and the content of the message, when we send a login code or a safety message. |
 | OpenFreeMap (Hyperknot Software Kft., Hungary) | Your device's IP address and which map tiles it requests. The request comes from your device, not from our server. Its own policy says it does not log IP addresses. |
-| Pilke staff | What the admin view shows, where that is needed for support or to deal with a safety or conduct report. Shared locations do not appear in the admin view. |
+| Pilke staff | What the admin view shows, where that is needed for support, to deal with a safety report, a conduct report or an in-app report, or to check photos and preferred names. Shared locations do not appear in the admin view. |
 | Google Play | What the app store receives as the distributor of the app. |
 
 We do not sell your data and we do not release it for marketing.
@@ -412,8 +441,9 @@ Finland.
 | Login codes. If a code is requested for a number that has no account, we store only a hash of the number. | A code expires after five minutes and is deleted by the following day at the latest. |
 | The email address and the record of accepted terms from a registration that was not finished | Two days at most, if the number is not confirmed. Once it is, they move to the account. |
 | Feedback you send us from the app, and the app version | For the life of the account; deleted with it. A copy is emailed to Pilke's support inbox and deleted from there within 12 months. |
-| Safety and conduct reports, their free text, and records of Safety button presses | 5 years from the report. |
-| The record that, after a safety report, the two of you are never suggested to each other again | Indefinitely. It does not lapse with time, and it is not undone by either person deleting their account. |
+| Safety reports, conduct reports and in-app reports, their free text, and records of Safety button presses | 5 years from the report. |
+| Records of the photo and preferred name check, and staff decisions | 12 months from the decision. Records not yet decided are kept until they are. Deleted with the account. |
+| The record that, after a safety report or a block, the two of you are never suggested to each other again | Indefinitely. It does not lapse with time, and it is not undone by either person deleting their account. |
 | A record of which version of the terms you accepted, and when you acknowledged the use of date feedback | As long as we may have to show what the processing was based on. |
 
 At the end of a retention period we delete the data or make it non-identifiable. If a
@@ -446,9 +476,9 @@ Two groups remain:
 
 - **Data that belongs as much to the other person.** Past dates, the feedback given about
   them, and no-show reports. The other person sees *Somebody* where you used to be.
-- **Safety decisions that leaving must not undo.** Safety and conduct reports, and the
-  record that, after a safety report, the two of you are never suggested to each other
-  again.
+- **Safety decisions that leaving must not undo.** Safety reports, conduct reports and
+  in-app reports, and the record that, after a safety report or a block, the two of you are
+  never suggested to each other again.
 
 Both are kept for the period set out in section 8, and your name is no longer attached to
 them.
@@ -513,6 +543,14 @@ If two different users say in their feedback within 90 days that the same person
 turn up, or that their photos gave a different impression, Pilke staff are told. A person
 looks into it, and the alert by itself leads to nothing automatically.
 
+Checking photos and preferred names is automated, and the check itself does two things: it
+hides a clearly explicit photo from others until a member of staff has looked at it, and it
+turns down a clearly offensive preferred name when you try to save it. Anything else it
+flags stays visible until staff have looked at it. Only a person ever removes a photo or a
+name. Without a photo others can see and a preferred name of your own, you cannot look for
+dates and are not shown to others as a match. You can ask for a person to look at the
+decision by writing to the address in section 1.
+
 In identity verification, the one-account rule, the blocklist and the age limit are
 automated: verification fails if the identity is on the blocklist, and registration ends and the
 account is deleted if you are under 18. You can ask for a person to look at the decision by writing to the address
@@ -546,7 +584,8 @@ the basis of legitimate interest (section 5), and are deleted with the account. 
 again cannot be withdrawn: once the numbers have been exchanged, withdrawing does not get
 them back. Section 5 says what withdrawing means in that situation.
 
-If another user has filed a safety or conduct report about you, you cannot see what it says. Otherwise
+If another user has filed a safety report, a conduct report or an in-app report about you,
+you cannot see what it says. Otherwise
 the person who filed it would be identifiable and reporting would become impossible. You
 can still ask us to confirm whether we hold such data about you.
 
