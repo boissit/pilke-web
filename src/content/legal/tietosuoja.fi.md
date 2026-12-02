@@ -83,8 +83,8 @@ siitä sinulle.
 **Porttikielto.** Porttikiellon annamme vain turvallisuussyistä: väkivallasta,
 uhkailusta tai seksuaalisesta häirinnästä. Jos tili on vahvistettu, tunniste
 tallennetaan estolistalle, eikä samaa henkilöllisyyttä voi enää vahvistaa uudelle tilille.
-Kielto on pysyvä, mutta henkilöstö voi purkaa sen. Jos estolistalla olevaa
-henkilöllisyyttä yritetään vahvistaa, vahvistus ei onnistu ja henkilöstö saa siitä
+Kielto on pysyvä, mutta ylläpitäjät voivat purkaa sen. Jos estolistalla olevaa
+henkilöllisyyttä yritetään vahvistaa, vahvistus ei onnistu ja ylläpitäjät saavat siitä
 tiedon.
 
 **Alle 18-vuotiaat.** Jos tunnistautuminen näyttää, että olet alle 18-vuotias,
@@ -198,7 +198,7 @@ numeroa ja sen, onko numerolla tili.
 
 IP-osoitteesta tallennamme yleensä vain tiivisteen. Jos kirjautuminen estetään liian
 monen väärän koodin vuoksi, tallennamme osoitteen sellaisenaan eston ajaksi, jotta
-henkilöstö voi tarvittaessa purkaa eston. Kaikki nämä tiedot poistetaan enintään kahden
+ylläpitäjät voivat tarvittaessa purkaa eston. Kaikki nämä tiedot poistetaan enintään kahden
 vuorokauden kuluessa.
 
 ### Kysymyssarjat
@@ -217,9 +217,9 @@ merkinnän siitä, että teitä ei turvallisuusilmoituksen tai eston jälkeen en
 toisillenne.
 
 Käytösilmoituksen teet vain, jos haluat: treffien palautteessa voit kertoa Pilkkeen
-henkilöstölle treffiparisi käytöksestä. Tallennamme, kuka ilmoituksen teki ja kenestä,
+ylläpitäjille treffiparisi käytöksestä. Tallennamme, kuka ilmoituksen teki ja kenestä,
 mitä treffejä se koskee, valitsemasi vaihtoehdot, vapaan tekstin, jos kirjoitit sitä, ja
-sen, missä vaiheessa ilmoituksen käsittely on. Ilmoituksen näkee vain Pilkkeen henkilöstö.
+sen, missä vaiheessa ilmoituksen käsittely on. Ilmoituksen näkevät vain Pilkkeen ylläpitäjät.
 
 Ilmiannon tai eston voit tehdä sovelluksessa linkistä Ilmianna tai estä, joka on ehdokkaan
 koko näkymässä, kutsussa ja sovittujen treffien sivulla. Ilmiannosta tallennamme, kuka sen
@@ -231,7 +231,7 @@ saa tietää ilmiannosta eikä estosta. Jos teillä oli avoin kutsu tai sovitut 
 saman ilmoituksen kuin mistä tahansa hylkäyksestä tai perumisesta.
 
 Jos kerrot treffien palautteessa, ettei treffiparisi tullut paikalle, tallennamme sen
-ilmoituksena saapumatta jättämisestä. Sen näkee vain Pilkkeen henkilöstö, eikä toinen
+ilmoituksena saapumatta jättämisestä. Sen näkevät vain Pilkkeen ylläpitäjät, eikä toinen
 osapuoli näe sitä koskaan. Siitä ei seuraa rajoitusta: rajoitus seuraa vain ilmoituksesta,
 joka tehdään treffien aikana treffipaikalla (luku 10).
 
@@ -385,7 +385,7 @@ Kun perut tunnistuksen, tunniste jää tilillesi, koska ilman sitä sama ihminen
 luoda uuden tilin tai kiertää porttikiellon. Sen peruste on silloin oikeutettu etu eikä
 suostumus. Estolistan tunniste säilyy samasta syystä, vaikka tili poistetaan.
 Porttikiellon annamme vain turvallisuussyistä: väkivallasta, uhkailusta tai seksuaalisesta
-häirinnästä. Kielto on pysyvä, mutta henkilöstö voi purkaa sen. Katsomme, että muiden
+häirinnästä. Kielto on pysyvä, mutta ylläpitäjät voivat purkaa sen. Katsomme, että muiden
 käyttäjien suojaaminen tällaiselta ihmiseltä painaa enemmän kuin hänen etunsa tulla
 unohdetuksi.
 
@@ -403,7 +403,7 @@ punninnasta selvityksen luvun 1 osoitteesta.
 | Didit Identity Spain, S.L. (Espanja) | Jos vahvistat henkilöllisyytesi: nimesi, syntymäaikasi ja henkilötunnuksesi tunnistautumisen ajan. Tietojemme mukaan Didit välittää tunnistautumisen Idura ApS:n (Tanska, entinen Criipto) tunnistusvälityspalvelun ja Telia Finland Oyj:n (Suomi) tunnistuksen välityspalvelun kautta pankkiin tai mobiilivarmenteen tarjoajalle. Didit käyttää omia [alihankkijoitaan](https://didit.me/terms/sub-processors/) (luku 2). |
 | GatewayAPI (Tanska) | Puhelinnumeron ja viestin sisällön, kun lähetämme kirjautumiskoodin tai turvaviestin. |
 | OpenFreeMap (Hyperknot Software Kft., Unkari) | Laitteesi IP-osoitteen ja sen, mitä karttaruutuja se pyytää. Pyyntö lähtee laitteeltasi, ei palvelimeltamme. Palvelun oman selosteen mukaan se ei tallenna IP-osoitteita. |
-| Pilkkeen henkilöstö | Sen, mitä ylläpitonäkymä näyttää, kun se on tarpeen käyttäjätuen, turvallisuus- tai käytösilmoituksen tai ilmiannon käsittelyn tai kuvien ja kutsumanimien tarkistuksen vuoksi. Jaettuja sijainteja ylläpitonäkymä ei näytä. |
+| Pilkkeen ylläpitäjät | Sen, mitä ylläpitonäkymä näyttää, kun se on tarpeen käyttäjätuen, turvallisuus- tai käytösilmoituksen tai ilmiannon käsittelyn tai kuvien ja kutsumanimien tarkistuksen vuoksi. Jaettuja sijainteja ylläpitonäkymä ei näytä. |
 | Google Play | Sen, mitä sovelluskauppa saa sovelluksen jakelijana. |
 
 Emme myy tietojasi emmekä luovuta niitä markkinointiin.
@@ -442,8 +442,8 @@ Suomessa.
 | Tieto henkilöllisyyden vahvistuksesta ja henkilötunnuksesta laskettu tunniste | Niin kauan kuin tilisi on olemassa, myös jos perut tunnistuksen. |
 | Tunnistautumiskerrat: tulos ja ajankohta, ei henkilöllisyyttä | 90 päivää. |
 | Tunnistautumisen tiedot Diditillä | Poistetaan heti, kun tulos on käsitelty, ja viimeistään kuukauden kuluttua. |
-| Estolistan tunniste | Turvallisuussyistä annetun kiellon tunniste pysyvästi, kunnes henkilöstö purkaa kiellon. Alaikäisen tunniste 18-vuotispäivään asti. Tilin poistaminen ei poista kumpaakaan. |
-| Henkilöstön merkinnät tilien yhdistämisestä, kielloista ja perutuista tunnistuksista | Vuosi. Merkinnöissä ei ole henkilöllisyyttä. |
+| Estolistan tunniste | Turvallisuussyistä annetun kiellon tunniste pysyvästi, kunnes ylläpitäjät purkavat kiellon. Alaikäisen tunniste 18-vuotispäivään asti. Tilin poistaminen ei poista kumpaakaan. |
+| Ylläpitäjien merkinnät tilien yhdistämisestä, kielloista ja perutuista tunnistuksista | Vuosi. Merkinnöissä ei ole henkilöllisyyttä. |
 | Suostumuksesi treffiparien etsintään ja sen versio | Kunnes perut suostumuksen tai poistat tilisi. |
 | Vastaus siihen, haluatko tavata uudelleen, ja vaihdettu puhelinnumero | 12 kuukautta treffien ajankohdasta, treffien mukana. |
 | Ilmoitukset saapumatta jättämisestä, myös palautteessa kerrotut, ja niistä seuraavat rajoitukset | 12 kuukautta ilmoituksesta. |
@@ -559,7 +559,7 @@ palautteessa kerrotusta saapumatta jättämisestä ei seuraa rajoitusta.
 
 Jos kaksi eri käyttäjää kertoo treffien palautteessa 90 päivän sisällä samasta ihmisestä,
 ettei hän tullut paikalle tai että hänen kuvansa antoivat erilaisen kuvan, Pilkkeen
-henkilöstö saa siitä tiedon. Asian käy läpi ihminen, eikä tieto itsessään johda mihinkään
+ylläpitäjät saavat siitä tiedon. Asian käy läpi ihminen, eikä tieto itsessään johda mihinkään
 automaattisesti.
 
 Kuvien ja kutsumanimien tarkistus on automaattinen, ja se tekee itse kaksi asiaa: piilottaa
