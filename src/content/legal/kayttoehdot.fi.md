@@ -99,7 +99,7 @@ luetelluin keinoin:
 - **Sijainnin jakaminen treffipaikalla** [tietosuojaselosteen](/tietosuoja) luvussa 3
   kuvatuin rajoituksin.
 - **Turvallisuusilmoitus**, jonka voit tehdä treffien jälkeen. Sen näkevät vain Pilkkeen
-  työntekijät.
+  ylläpitäjät.
 - **Ehdotukset turvallisuusilmoituksen jälkeen.** Kun teet treffien jälkeen
   turvallisuusilmoituksen, emme ehdota teitä enää koskaan toisillenne emmekä kerro
   toiselle syytä.
@@ -241,7 +241,7 @@ Nimeä ja sähköpostiosoitetta ei tarvita, jos ilmoitus koskee lapsen seksuaali
 hyväksikäyttöä.
 
 Kerromme, että ilmoitus on tullut perille, ja sen jälkeen, mitä päätimme. Ilmoitukset
-käsittelee Pilkkeen työntekijä. Jos poistamme sisältöä tai rajoitamme tiliä ilmoituksen
+käsittelee Pilkkeen ylläpitäjä. Jos poistamme sisältöä tai rajoitamme tiliä ilmoituksen
 vuoksi, kerromme käyttäjälle, jota päätös koskee, mitä teimme ja miksi. Hän voi pyytää
 päätöksen uudelleenarviointia luvussa 8 kerrotulla tavalla.
 
