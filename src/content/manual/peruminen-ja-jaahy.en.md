@@ -38,6 +38,8 @@ If you cancel often, your time-outs get longer. Each date you've cancelled in th
 
 You can always decline an invite without giving a reason, and it's better to decline than to leave it hanging. But the app doesn't work if everyone declines invites, so declining gets you a short time-out (1). During this time-out, you're still shown to other people and can answer the invites you receive.
 
+If you block someone with the *Report or block* link, an open invite or upcoming date between you ends without a time-out. See [Safety](/en/guide/turvallisuus#report-or-block).
+
 ## What your date sees when you cancel
 
 Your date is told straight away when you cancel. The time of the date is freed for both of you. If you invited them, you don't get your sparks back. If they invited you, they get their sparks back.

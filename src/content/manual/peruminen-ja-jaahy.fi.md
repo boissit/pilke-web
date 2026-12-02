@@ -38,6 +38,8 @@ Jos perut usein, jäähy pitenee. Jokainen sovittujen treffien peruminen viimeis
 
 Kutsun voi aina hylätä perustelematta, ja se on parempi hylätä kuin jättää roikkumaan. Sovellus ei kuitenkaan toimi, jos kaikki hylkäävät kutsuja, joten siitä saa lyhyen jäähyn (1). Tämän jäähyn aikana näyt edelleen muiden ehdokkaissa ja voit vastata saamiisi kutsuihin.
 
+Jos estät toisen linkistä *Ilmianna tai estä*, avoin kutsu tai sovitut treffit päättyvät ilman jäähyä. Katso [Turvallisuus](/ohje/turvallisuus#ilmianna-tai-estä).
+
 ## Miten peruminen näkyy toiselle
 
 Toinen saa perumisesta heti ilmoituksen. Sovittu aika vapautuu teiltä molemmilta. Jos kutsuit hänet, kipinöitäsi ei palauteta. Jos hän kutsui sinut, hänen kipinänsä palautetaan.

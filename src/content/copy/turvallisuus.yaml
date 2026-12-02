@@ -63,8 +63,8 @@
 # safety button. The button texts the trusted contact and reaches no staff yet, so
 # the rewrite waits on https://github.com/boissit/treffit-backend/issues/40.
 'safety.report.body':
-  fi: 'Jos olosi treffeillä oli turvaton, kerro siitä treffien jälkeisessä palautteessa. Tästä syntyy ilmoitus Pilkkeen ylläpidolle, ja reagoimme siihen niin pian kuin mahdollista.'
-  en: 'If you didn’t feel safe on the date, say so in your feedback afterwards. That sends a report to the Pilke team, and we’ll act on it as soon as we can.'
+  fi: 'Jos olosi treffeillä oli turvaton, kerro siitä treffien jälkeisessä palautteessa. Tästä syntyy ilmoitus Pilkkeen ylläpidolle, ja reagoimme siihen niin pian kuin mahdollista. Ehdokkaan, kutsun ja treffien alareunassa on myös linkki ”Ilmianna tai estä”. Sen kautta voit ilmiantaa toisen, estää hänet tai tehdä molemmat.'
+  en: 'If you didn’t feel safe on the date, say so in your feedback afterwards. That sends a report to the Pilke team, and we’ll act on it as soon as we can. There’s also a “Report or block” link at the bottom of a match, an invite and a date. Use it to report someone, block them, or both.'
 
 # ──────────────────────────────────────────────────────────────────────────
 # Meeting somebody safely

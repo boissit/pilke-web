@@ -19,6 +19,26 @@ Osa käyttäjistä on vahvistanut henkilöllisyytensä pankkitunnuksilla tai mob
 
 Jos suljemme vahvistetun tilin turvallisuussyistä, samaa henkilöllisyyttä ei voi enää vahvistaa uudelle tilille.
 
+## Ilmianna tai estä
+
+Ehdokkaan koko näkymän, saamasi tai lähettämäsi kutsun ja sovittujen treffien alareunassa on linkki *Ilmianna tai estä*. Sen kautta voit ilmiantaa toisen, estää hänet tai tehdä molemmat.
+
+Kun estät jonkun, hän katoaa näkyvistäsi, eikä Pilke ehdota teitä enää toisillenne. Estämisestä ei tule jäähyä.
+
+Jos teillä on avoin kutsu tai sovitut treffit, ne päättyvät tavalliseen tapaan: saamasi kutsu hylätään, lähettämäsi kutsu perutaan ja treffit perutaan. Toinen saa siitä saman ilmoituksen kuin mistä tahansa hylkäyksestä tai perumisesta, eikä hänelle kerrota syytä. Jos treffit ovat jo alkaneet, niitä ei peruta, mutta esto pysyy.
+
+Kun ilmiannat jonkun, valitse kohdassa *Mistä on kyse?* yksi vaihtoehto: *Loukkaava kuva*, *Loukkaava nimi tai teksti*, *Häirintä*, *Oloni on turvaton*, *Vaikuttaa alaikäiseltä* tai *Jokin muu*. Kohtaan *Kerro omin sanoin* voit halutessasi kirjoittaa lisää, enintään {{feedback.report_max_chars}} merkkiä.
+
+Vain Pilkkeen ylläpitäjät näkevät ilmiantosi, eikä toinen saa tietää siitä. Jos valitset *Vaikuttaa alaikäiseltä*, käsittelemme ilmiannon kiireellisenä. Hätätilanteessa soita 112.
+
+### Kuvat ja kutsumanimet
+
+Tarkistamme profiilikuvat ja kutsumanimet automaattisesti omilla palvelimillamme. Jos tarkistus merkitsee kuvan tai nimen, ylläpitäjä katsoo sen. Selvästi seksuaalisen kuvan piilotamme muilta siihen asti. Selvästi loukkaavaa kutsumanimeä et voi tallentaa.
+
+Jos poistamme kuvasi tai kutsumanimesi, koska se on käyttöehtojen vastainen, kerromme siitä sinulle. Voit lisätä tilalle uuden.
+
+Kun sinulla on kuva ja kutsumanimi, voit etsiä treffejä ja näyt muiden ehdokkaissa. Jos kuvasi odottaa tarkistusta, voit tehdä molemmat vasta, kun se on hyväksytty. Jo lähettämäsi kutsut ja sovitut treffit pysyvät ennallaan.
+
 ## Turvallisuusilmoitus
 
 Kun vastaat palautteen kysymykseen *Miten treffit sujuivat?* *Ok* tai *Huonosti*, kysymme seuraavaksi *Tuntuiko olosi turvalliselta treffeillä?* Vastaus *Oloni oli turvaton* luo ilmoituksen Pilkkeen ylläpidolle. Saman ilmoituksen voit tehdä missä kohtaa kyselyä tahansa yläreunan linkistä *Koin oloni turvattomaksi*. Valitse kohdassa *Miksi olosi oli turvaton?* vähintään yksi syy. Kohtaan *Vapaa sana* voit kertoa omin sanoin, enintään {{feedback.report_max_chars}} merkkiä.
