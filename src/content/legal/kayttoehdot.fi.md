@@ -108,7 +108,7 @@ luetelluin keinoin:
 
 Osa käyttäjistä on vahvistanut henkilöllisyytensä pankkitunnuksilla tai
 mobiilivarmenteella, ja heidän profiilissaan näkyy tunnistusmerkki. Merkki kertoo, että käyttäjä on
-tunnistautunut ja on täysi-ikäinen. Kutsumanimeä ja kuvaa emme tarkista. Käyttäjien
+tunnistautunut ja on täysi-ikäinen. Kutsumanimestä tai kuvasta merkki ei kerro mitään. Käyttäjien
 taustoja emme tarkista, emmekä voi taata, että käyttäjä ilman merkkiä on väittämänsä
 henkilö. Emme myöskään valvo tapaamisia emmekä ole
 niissä läsnä. Ole yhtä varovainen kuin tavatessasi kenet tahansa tuntemattoman: kerro

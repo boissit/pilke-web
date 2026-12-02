@@ -104,16 +104,16 @@
   en: 'Feedback you gave about others, as an anonymous summary the matching uses. Nothing in it says anything about you or links it to you.'
 
 'legal.deletion.kept.two':
-  fi: 'Turvallisuus- ja käytösilmoitukset ja niiden vapaa teksti, sekä sinun kirjoittamat että sinusta kirjoitetut.'
-  en: 'Safety and conduct reports and any text written in them, both by you and about you.'
+  fi: 'Turvallisuus- ja käytösilmoitukset, ilmiannot ja niiden vapaa teksti, sekä sinun kirjoittamat että sinusta kirjoitetut.'
+  en: 'Safety reports, conduct reports, in-app reports and any text written in them, both by you and about you.'
 
 'legal.deletion.kept.three':
   fi: 'Merkintä siitä, että olet painanut turvapainiketta.'
   en: 'A record that you pressed the Safety button.'
 
 'legal.deletion.kept.four':
-  fi: 'Merkintä siitä, että teitä ei turvallisuusilmoituksen jälkeen enää ehdoteta toisillenne. Lähteminen ei muuta sitä.'
-  en: 'A record that, after a safety report, the two of you are never suggested to each other again. Leaving doesn’t change that.'
+  fi: 'Merkintä siitä, että teitä ei turvallisuusilmoituksen tai eston jälkeen enää ehdoteta toisillenne. Lähteminen ei muuta sitä.'
+  en: 'A record that, after a safety report or a block, the two of you are never suggested to each other again. Leaving doesn’t change that.'
 
 'legal.deletion.kept.five':
   fi: 'Ilmoitukset saapumatta jättämisestä, molempiin suuntiin.'

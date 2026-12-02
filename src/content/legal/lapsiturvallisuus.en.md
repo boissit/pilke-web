@@ -44,8 +44,11 @@ was designed rather than a restriction added later:
 - **Users cannot send each other images, files or links.**
 - The only content a user uploads is their own profile photograph, which under the terms
   must recognisably be them.
-- The service's only free-text field is the safety report, which is never shown to
-  another user.
+- The only text a user writes that others see is their preferred name. Other free text can be written only
+  in safety reports, conduct reports and in-app reports, which are never shown to another
+  user.
+- We check profile photos and preferred names automatically, and an administrator looks
+  at everything the check flags.
 
 There is therefore no channel by which one user could send material to another. In
 practice the only route by which image material can enter the service is a profile
@@ -56,6 +59,10 @@ photograph, and that is shown only to the adult users met through the service.
 **In the app.** After a date you can file a safety report about the person you met.
 Only Pilke's administrators see it, it is never shown to the other user, and you can
 write freely in it about what happened.
+
+There is also a *Report or block* link at the bottom of a match, an invite and an upcoming
+date. If someone seems to be under 18, choose *Seems under 18* in the report. Only Pilke's
+administrators see it.
 
 **By email.** Child safety concerns can always be sent to **contact@pilke.app**. This
 route is open to anyone — including someone who does not use Pilke and has never created

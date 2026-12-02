@@ -45,8 +45,11 @@ myöhemmin lisätty rajoitus:
 - **Käyttäjät eivät voi lähettää toisilleen kuvia, tiedostoja eivätkä linkkejä.**
 - Ainoa käyttäjän itsensä lataama sisältö on hänen oma profiilikuvansa, jossa
   käyttöehtojen mukaan on oltava hän itse tunnistettavasti.
-- Palvelun ainoa vapaa tekstikenttä on turvallisuusilmoitus, jota ei koskaan näytetä
-  toiselle käyttäjälle.
+- Ainoa teksti, jonka käyttäjä itse kirjoittaa ja muut näkevät, on kutsumanimi. Muuta vapaata tekstiä voi
+  kirjoittaa vain turvallisuus- ja käytösilmoitukseen sekä ilmiantoon, eikä niitä koskaan
+  näytetä toiselle käyttäjälle.
+- Tarkistamme profiilikuvat ja kutsumanimet automaattisesti, ja ylläpitäjä katsoo kaiken,
+  minkä tarkistus merkitsee.
 
 Palveluun ei siis ole kanavaa, jolla yksi käyttäjä voisi lähettää toiselle aineistoa.
 Käytännössä ainoa reitti, jolla kuva-aineisto voi tulla palveluun, on profiilikuva, ja se
@@ -57,6 +60,10 @@ näkyy vain palvelun kautta kohdatuille aikuisille käyttäjille.
 **Sovelluksessa.** Treffien jälkeen voit tehdä treffikumppanistasi
 turvallisuusilmoituksen. Sen näkevät vain Pilkkeen ylläpitäjät, se ei näy koskaan toiselle
 käyttäjälle, ja siihen voi kirjoittaa vapaasti mitä on tapahtunut.
+
+Ehdokkaan, kutsun ja sovittujen treffien alareunassa on lisäksi linkki *Ilmianna tai estä*.
+Jos joku vaikuttaa alaikäiseltä, valitse ilmiannossa *Vaikuttaa alaikäiseltä*. Ilmiannon
+näkevät vain Pilkkeen ylläpitäjät.
 
 **Sähköpostilla.** Lasten turvallisuutta koskevat ilmoitukset voi aina lähettää
 osoitteeseen **contact@pilke.app**. Tämä reitti on avoin kaikille — myös ihmiselle, joka
