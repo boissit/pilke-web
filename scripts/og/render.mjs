@@ -62,6 +62,8 @@ for (const lang of ['fi', 'en']) {
     lang,
     fonts: pathToFileURL(at('public/fonts')).href,
     hero: pathToFileURL(at(`src/assets/photos/hero-cutout-${lang}.png`)).href,
+    // Inline, because a mask image is fetched with CORS and a file: URL fails it.
+    phoneMask: `data:image/png;base64,${readFileSync(at('src/assets/photos/hero-cutout-phone.png')).toString('base64')}`,
     wordmark,
     headline,
     sparklePath,

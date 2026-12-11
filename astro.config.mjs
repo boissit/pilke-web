@@ -6,8 +6,14 @@ export default defineConfig({
   site: 'https://pilke.app',
 
   // `sitemap-index.xml`, named in `public/robots.txt`: every page at its slashless
-  // address. The redirects below and the 404 are left out by the integration itself.
-  integrations: [sitemap()],
+  // address. The redirects below and the 404 are left out by the integration itself,
+  // and the user guide by the filter, because `robots.txt` keeps crawlers out of it
+  // and a sitemap listing blocked addresses is one a search console complains about.
+  integrations: [
+    sitemap({
+      filter: (page) => !/^https:\/\/pilke\.app\/(ohje|en\/guide)(\/|$)/.test(page),
+    }),
+  ],
 
   // `/tietosuoja`, not `/tietosuoja/`. The app links to the slashless form —
   // `legalUrl()` in pilke-app builds `${LEGAL_SITE}/${slug}` — and the default

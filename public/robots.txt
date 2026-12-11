@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
+# The user guide, in both languages (`manualSegment` in src/i18n/manual.ts). No
+# trailing slash, so the guide's front page, /ohje and /en/guide, is covered too.
+# astro.config.mjs keeps the same paths out of the sitemap.
+Disallow: /ohje
+Disallow: /en/guide
 
 Sitemap: https://pilke.app/sitemap-index.xml

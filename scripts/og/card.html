@@ -3,7 +3,8 @@
   The share card: what a link to pilke.app shows in a chat or a feed. `render.mjs`
   fills the placeholders and photographs this page at 1200 × 630, once per language.
   Everything on it is the site's own: the wordmark, the hero's headline and its
-  photograph on the coral disc, the peach ground and the sparkle.
+  photograph on the coral disc, drawn as the hero draws it, the peach ground and
+  the sparkle.
 -->
 <html lang="{{lang}}">
   <head>
@@ -59,21 +60,47 @@
         letter-spacing: -0.01em;
       }
 
+      /*
+        The hand and phone on the disc as the front page's hero draws them
+        (`.hero-art` in `src/pages/[...lang]/index.astro`): the same fractions of the
+        disc, and the same mask, the disc's own circle plus the phone's body. So the
+        hand ends at the disc's edge and only the phone stands out of it.
+      */
+      .art {
+        --d: 520px;
+        --cut-top: 46px;
+        position: absolute;
+        left: 640px;
+        top: 0;
+        width: var(--d);
+        height: 630px;
+      }
+
       .disc {
         position: absolute;
-        left: 660px;
-        top: 90px;
-        width: 600px;
-        height: 600px;
+        left: 0;
+        top: calc(var(--cut-top) + var(--d) * 0.6352);
+        width: var(--d);
+        height: var(--d);
         border-radius: 50%;
         background: #ffa98c;
+        transform: translateY(-50%);
       }
 
       .hero {
+        --circle: radial-gradient(
+          circle calc(var(--d) * 0.5) at calc(var(--d) * 0.7289) calc(var(--d) * 0.6417),
+          #000 calc(var(--d) * 0.5),
+          transparent calc(var(--d) * 0.5 + 1px)
+        );
         position: absolute;
-        left: 590px;
-        top: 52px;
-        width: 630px;
+        left: calc(var(--d) * -0.2289);
+        top: calc(var(--cut-top) - var(--d) * 0.0065);
+        width: calc(var(--d) * 1.1889);
+        mask-image: var(--circle), url('{{phoneMask}}');
+        mask-size: 100% 100%, 100% 100%;
+        mask-repeat: no-repeat;
+        mask-composite: add;
       }
 
       .sparkle {
@@ -90,8 +117,10 @@
       <path d="{{sparklePath}}" />
     </svg>
 
-    <div class="disc"></div>
-    <img class="hero" src="{{hero}}" alt="" />
+    <div class="art">
+      <div class="disc"></div>
+      <img class="hero" src="{{hero}}" alt="" />
+    </div>
 
     <div class="copy">
       <div class="wordmark">{{wordmark}}</div>

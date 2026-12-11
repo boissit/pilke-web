@@ -27,9 +27,10 @@
   en: 'A date has to be safe before it can be fun. We keep you safe with hand-picked places, the Safety button and ways to report anything that felt wrong.'
 
 # What a search result and a shared link show; see `meta.title` in `site.yaml`.
+# Identity verification first, as on the page.
 'safety.meta.description':
-  fi: 'Tarkoin valikoidut treffipaikat, turvapainike ja ilmianto: näin Pilke pitää treffit turvallisina. Lue myös turvallisten treffien perusteet.'
-  en: 'Hand-picked places, the Safety button and ways to report anything that felt wrong: how Pilke keeps dates safe, and the basics of a safe date.'
+  fi: 'Vahva tunnistautuminen, tarkoin valikoidut treffipaikat, turvapainike ja ilmianto: näin Pilke pitää treffit turvallisina. Lue myös turvallisten treffien perusteet.'
+  en: 'Identity verification, hand-picked places, the Safety button and ways to report anything that felt wrong: how Pilke keeps dates safe, and the basics of a safe date.'
 
 # ──────────────────────────────────────────────────────────────────────────
 # The tools
