@@ -27,15 +27,11 @@
   fi: 'Meistä'
   en: 'About us'
 
-# New copy, both languages.
-'about.meta.title':
-  fi: 'Meistä – Pilke'
-  en: 'About us – Pilke'
-
-# New copy, both languages.
+# What a search result and a shared link show; see `meta.title` in `site.yaml`.
+# The page's own question, and the sauna from the timeline.
 'about.meta.description':
-  fi: 'Miksi teimme Pilkkeen ja mihin olemme menossa.'
-  en: 'Why we made Pilke, and where it’s going.'
+  fi: 'Miksi teimme Pilkkeen ja mihin olemme menossa. Idea syntyi saunan lauteilla vuonna 2019: mitä jos treffisovelluksen kautta pääsisi treffeille?'
+  en: 'Why we made Pilke, and where it’s going. The idea was born in a sauna in 2019: what if a dating app actually got you dates?'
 
 # The owner's text, in four paragraphs and the question between them, which the
 # page draws large. The English is a draft translation.

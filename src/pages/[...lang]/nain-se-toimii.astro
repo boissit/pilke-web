@@ -32,7 +32,7 @@ const lang = localeOf(Astro.params);
 const t = useTranslations(lang);
 ---
 
-<Base lang={lang}>
+<Base lang={lang} title={t('detail.meta.title')} description={t('detail.meta.description')}>
   <PageHead title={t('detail.title')} lead={t('detail.lead')} />
   <GridLayout lang={lang} />
 </Base>

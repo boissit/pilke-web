@@ -45,6 +45,7 @@ import SparkleScatter from '../../components/SparkleScatter.astro';
 import Phone from '../../components/Phone.astro';
 import QualityCard from '../../components/safety/QualityCard.astro';
 import SafetyMap from '../../components/safety/SafetyMap.astro';
+import { siteStructuredData } from '../../data/structured-data';
 import { localeOf, localePath, localeRoutes, useTranslations } from '../../i18n/ui';
 import Base from '../../layouts/Base.astro';
 
@@ -120,7 +121,13 @@ const notFor = [
 ];
 ---
 
-<Base lang={lang} betaPhoto={{ src: photos.beta, alt: t('photo.beta') }}>
+<Base
+  lang={lang}
+  title={t('meta.title')}
+  description={t('meta.description')}
+  structuredData={siteStructuredData(lang, Astro.site!, t('meta.description'))}
+  betaPhoto={{ src: photos.beta, alt: t('photo.beta') }}
+>
   <section>
     <div class="wrap hero">
       <SparkleScatter

@@ -1,8 +1,13 @@
 // @ts-check
+import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
   site: 'https://pilke.app',
+
+  // `sitemap-index.xml`, named in `public/robots.txt`: every page at its slashless
+  // address. The redirects below and the 404 are left out by the integration itself.
+  integrations: [sitemap()],
 
   // `/tietosuoja`, not `/tietosuoja/`. The app links to the slashless form —
   // `legalUrl()` in pilke-app builds `${LEGAL_SITE}/${slug}` — and the default

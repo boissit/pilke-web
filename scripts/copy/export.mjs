@@ -278,12 +278,12 @@ const mdTitle = (collection, slug) => {
   navigation gives it.
 */
 const PAGES = [
-  { id: 'etusivu', group: 'pages', route: '/', label: { fi: 'Etusivu', en: 'Front page' } },
+  // The front page's head is the site's, and is listed under Metatekstit below.
+  { id: 'etusivu', group: 'pages', route: '/', region: 'main', label: { fi: 'Etusivu', en: 'Front page' } },
   { id: 'nain-se-toimii', group: 'pages', route: '/nain-se-toimii', label: both('nav.how') },
   { id: 'turvallisuus', group: 'pages', route: '/turvallisuus', label: both('nav.safety') },
   { id: 'kysyttya', group: 'pages', route: '/kysyttya', label: both('nav.questions') },
-  // The one page with a title and description of its own, so its head is read too.
-  { id: 'meista', group: 'pages', route: '/meista', region: ['main', 'meta'], label: both('nav.about') },
+  { id: 'meista', group: 'pages', route: '/meista', label: both('nav.about') },
   { id: 'ohje', group: 'guide', route: '/ohje', label: both('manual.title') },
   ...guide.map((d) => ({ id: `ohje/${d.slug}`, group: 'guide', route: `/ohje/${d.slug}`, label: mdTitle('manual', d.slug), body: d })),
   ...legalDocs.map((slug) => ({
@@ -395,7 +395,8 @@ for (const page of PAGES) {
   const traced = occurrences.get(page.route);
   if (!traced) throw new Error(`The build has no page at ${page.route}.`);
   const tracedEn = occurrences.get(enRoute(page.route)) ?? [];
-  const regions = [page.region ?? 'main'].flat();
+  // Every page has a title and description of its own, so its head is read with it.
+  const regions = [page.region ?? ['main', 'meta']].flat();
   const items = [];
   const seen = new Set();
 

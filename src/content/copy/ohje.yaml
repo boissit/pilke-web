@@ -19,6 +19,12 @@
   fi: 'Näin Pilkettä käytetään ja näin sen osat toimivat.'
   en: 'How to use Pilke, and how each part works.'
 
+# What a search result and a shared link show; see `meta.title` in `site.yaml`.
+# The guide's own pages take their lead as their description.
+'manual.meta.description':
+  fi: 'Näin Pilkettä käytetään ja näin sen osat toimivat: kalenteri, kipinät, ehdokkaat, kutsut, jäähy, treffipäivä, turvallisuus ja treffipalaute.'
+  en: 'How to use Pilke, and how each part works: your calendar, sparks, who you’re shown, invites, time-outs, the day of your date, safety and feedback.'
+
 'manual.empty':
   fi: 'Ohjeita ei ole vielä julkaistu.'
   en: 'No guides have been published yet.'

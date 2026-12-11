@@ -12,6 +12,7 @@ import '../styles/global.css';
 import '../styles/soft.css';
 import SiteFooter from '../components/SiteFooter.astro';
 import SiteHeader from '../components/SiteHeader.astro';
+import Seo from '../components/Seo.astro';
 import { useTranslations, type Lang } from '../i18n/ui';
 
 interface Props {
@@ -23,15 +24,20 @@ interface Props {
   alternate?: string;
   /** A photograph for the beta card in the footer; see `SiteFooter.astro`. */
   betaPhoto?: { src: ImageMetadata; alt: string };
-  /** The page's own title and description, where it has them. Left out, the site's. */
-  title?: string;
-  description?: string;
+  /**
+   * The page's own title and description, required so that no two pages share one.
+   * The title is the whole `<title>`, brand included: `pageTitle()` adds it.
+   */
+  title: string;
+  description: string;
+  /** Kept out of search results; see `Seo.astro`. */
+  noindex?: boolean;
+  /** JSON-LD for the page; see `Seo.astro`. */
+  structuredData?: object[];
 }
 
-const { lang, alternate, betaPhoto } = Astro.props;
+const { lang, alternate, betaPhoto, title, description, noindex, structuredData } = Astro.props;
 const t = useTranslations(lang);
-const title = Astro.props.title ?? t('meta.title');
-const description = Astro.props.description ?? t('meta.description');
 ---
 
 <!doctype html>
@@ -39,8 +45,7 @@ const description = Astro.props.description ?? t('meta.description');
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
-    <meta name="description" content={description} />
+    <Seo lang={lang} title={title} description={description} noindex={noindex} structuredData={structuredData} />
     <!--
       The owner's release favicons: the *P* and its sparkle on the peach tile. An
       SVG scales to whatever the browser asks for, the PNGs are for the ones that
@@ -50,20 +55,7 @@ const description = Astro.props.description ?? t('meta.description');
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-
-    <!--
-      Both languages point at each other so a search engine offers the reader the
-      one they asked for, and `x-default` names Finnish because that is the
-      product's language rather than a fallback.
-    -->
-    <link rel="alternate" hreflang="fi" href={new URL('/', Astro.site)} />
-    <link rel="alternate" hreflang="en" href={new URL('/en', Astro.site)} />
-    <link rel="alternate" hreflang="x-default" href={new URL('/', Astro.site)} />
-
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content={lang === 'fi' ? 'fi_FI' : 'en_GB'} />
+    <link rel="manifest" href="/site.webmanifest" />
   </head>
 
   <body>
