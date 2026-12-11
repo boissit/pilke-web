@@ -22,6 +22,16 @@
   fi: 'Pilke on todella erilainen verrattuna muihin deittisovelluksiin. Tällä sivulla pyrimme selventämään Pilkkeen toimintaa.'
   en: 'Pilke is very different from other dating apps. Here’s how it works.'
 
+# What a search result and a shared link show; see `meta.title` in `site.yaml`.
+# The heading carries the name already, so it is the title as it stands.
+'detail.meta.title':
+  fi: 'Näin Pilke toimii'
+  en: 'How Pilke works'
+
+'detail.meta.description':
+  fi: 'Kalenteri, treffipaikat, ehdokkaiden valinta, kutsut, kipinät ja treffipalaute. Näin Pilke vie sinut treffeille ilman chattia.'
+  en: 'Your calendar, the venues, how candidates are chosen, invites, sparks and feedback after the date. How Pilke gets you on a date without chatting.'
+
 # ──────────────────────────────────────────────────────────────────────────
 # Before the first invitation
 # ──────────────────────────────────────────────────────────────────────────

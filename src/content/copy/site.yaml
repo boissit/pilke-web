@@ -48,19 +48,36 @@
 # ──────────────────────────────────────────────────────────────────────────
 # The document itself
 #
-# The title and description of every page on the site but `/meista`, which has
-# its own in `meista.yaml`. One pair rather than one per page: `Base.astro` sets
-# them wherever a page passes none, and a per-page description is a promise to
-# keep every one of them current.
+# What a search result and a shared link show, drawn by `Seo.astro`. Every page
+# has its own title and description, kept beside the page's other copy (`*.meta.*`
+# in its file, and the legal documents' in `legal.yaml`); the guide's pages take
+# their description from their own lead. These are the front page's, the two patterns every other
+# title is built with, and the share card's description for a screen reader.
+#
+# A description is a sentence or two, about 120 to 160 characters: a search
+# result cuts what is longer.
 # ──────────────────────────────────────────────────────────────────────────
 
 'meta.title':
-  fi: 'Pilke'
-  en: 'Pilke'
+  fi: 'Pilke – Vihdoin, treffisovellus'
+  en: 'Pilke – Finally, a dating app'
 
 'meta.description':
   fi: 'Pilke on suomalainen treffisovellus ilman swaippailua ja chättäilyä. Saat kutsun, jossa on jo aika ja paikka, ja menet treffeille.'
   en: 'Pilke is a Finnish dating app with no swiping and no chatting. You get an invite with the time and place already set, and you go on the date.'
+
+# `{title}` is the page's own heading.
+'meta.title.page':
+  fi: '{title} – Pilke'
+  en: '{title} – Pilke'
+
+'meta.title.manual':
+  fi: '{title} – Pilkkeen käyttöohje'
+  en: '{title} – Pilke user guide'
+
+'meta.image.alt':
+  fi: 'Pilke-logo ja teksti ”Vihdoin, treffisovellus”. Kädessä on puhelin, jossa näkyy Pilkkeen etusivu.'
+  en: 'The Pilke logo and the words “Finally, a dating app”, beside a hand holding a phone with the Pilke home screen.'
 
 # ──────────────────────────────────────────────────────────────────────────
 # The bar at the top, and the link that skips it

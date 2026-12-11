@@ -17,7 +17,7 @@
 import ManualStep from '../../../components/ManualStep.astro';
 import PageHead from '../../../components/PageHead.astro';
 import { manualFile, manualHref, manualPages, manualSegment } from '../../../i18n/manual';
-import { defaultLang, langs, useTranslations } from '../../../i18n/ui';
+import { defaultLang, langs, pageTitle, useTranslations } from '../../../i18n/ui';
 import Base from '../../../layouts/Base.astro';
 import { renderManualBody } from '../../../manual/body';
 
@@ -44,7 +44,12 @@ const { draft } = entry.data;
 const blocks = await renderManualBody(entry.body ?? '', lang, draft, manualFile(entry));
 ---
 
-<Base lang={lang}>
+<Base
+  lang={lang}
+  title={pageTitle(lang, page.text[lang].title, 'manual')}
+  description={page.text[lang].lead}
+  noindex={draft}
+>
   <PageHead title={page.text[lang].title} lead={page.text[lang].lead} />
 
   <section class="slab slab-white">

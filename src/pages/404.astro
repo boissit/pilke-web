@@ -9,7 +9,7 @@
  * at the English front page: this page has no English twin to switch to.
  */
 import PageHead from '../components/PageHead.astro';
-import { localePath, useTranslations } from '../i18n/ui';
+import { localePath, pageTitle, useTranslations } from '../i18n/ui';
 import Base from '../layouts/Base.astro';
 
 const t = useTranslations('fi');
@@ -20,7 +20,13 @@ const lead = t('notfound.lead').split('{link}');
 const enLead = en('notfound.lead').split('{link}');
 ---
 
-<Base lang="fi" alternate={localePath('en')}>
+<Base
+  lang="fi"
+  alternate={localePath('en')}
+  title={pageTitle('fi', t('notfound.title'))}
+  description={t('meta.description')}
+  noindex
+>
   <PageHead title={t('notfound.title')}>
     <Fragment slot="lead">{lead[0]}<a href={localePath('fi')}>{t('notfound.lead.link')}</a>{lead[1]}</Fragment>
   </PageHead>

@@ -13,21 +13,29 @@ export function otherLanguage(lang: Lang): Lang {
 }
 
 /**
- * `pathname` in the other language.
+ * The address a page is served at, from the path it is built at.
  *
  * The build is `format: 'file'`, so while building the path is the file's —
  * `/en/turvallisuus.html`, `/index.html`, `/en.html` — and the extension and an
- * `index` are dropped before the language is, or the front page would link to
- * `/.html`.
+ * `index` are dropped, or the front page would be `/.html`. GitHub Pages serves
+ * every one of them without the extension.
+ */
+export function pagePath(pathname: string): string {
+  return pathname.replace(/\.html$/, '').replace(/(^|\/)index$/, '$1').replace(/(.)\/$/, '$1') || '/';
+}
+
+/**
+ * `pathname` in the other language.
+ *
+ * The extension and an `index` are dropped (`pagePath`) before the language is.
  *
  * The manual is the one section whose path is spelled differently per language —
  * `/ohje` and `/en/guide` — so its segment is translated on the way across.
  */
 export function otherLanguageHref(pathname: string, lang: Lang): string {
   const other = otherLanguage(lang);
-  const path = pathname.replace(/\.html$/, '').replace(/(^|\/)index$/, '$1');
   const route = manualRouteIn(
-    path.replace(/^\/en(\/|$)/, '/').replace(/^\/+/, '').replace(/\/$/, ''),
+    pagePath(pathname).replace(/^\/en(\/|$)/, '/').replace(/^\/+/, '').replace(/\/$/, ''),
     lang,
     other,
   );

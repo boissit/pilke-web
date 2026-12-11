@@ -23,6 +23,11 @@
   fi: 'Kysymykset, palaute ja avunpyynnöt: kirjoita meille sähköpostia.'
   en: 'Questions, feedback or need help? Email us.'
 
+# What a search result and a shared link show; see `meta.title` in `site.yaml`.
+'contact.meta.description':
+  fi: 'Kysymykset, palaute ja avunpyynnöt: kirjoita meille osoitteeseen contact@pilke.app. Samasta osoitteesta tavoitat meidät myös media- ja yhteistyöasioissa.'
+  en: 'Questions, feedback or need help? Email us at contact@pilke.app. The same address reaches us for press and partnership enquiries.'
+
 # ──────────────────────────────────────────────────────────────────────────
 # What to write about
 #

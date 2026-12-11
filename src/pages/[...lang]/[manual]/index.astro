@@ -13,7 +13,7 @@
  */
 import PageHead from '../../../components/PageHead.astro';
 import { manualHref, manualPages, manualSegment } from '../../../i18n/manual';
-import { defaultLang, langs, useTranslations } from '../../../i18n/ui';
+import { defaultLang, langs, pageTitle, useTranslations } from '../../../i18n/ui';
 import Base from '../../../layouts/Base.astro';
 
 export const getStaticPaths = () =>
@@ -28,7 +28,7 @@ const t = useTranslations(lang);
 const pages = await manualPages();
 ---
 
-<Base lang={lang}>
+<Base lang={lang} title={pageTitle(lang, t('manual.title'))} description={t('manual.meta.description')}>
   <PageHead title={t('manual.title')} lead={t('manual.lead')} />
 
   <section class="slab slab-white">

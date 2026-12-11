@@ -16,7 +16,7 @@ import Icon from '../../components/Icon.astro';
 import SparkleScatter from '../../components/SparkleScatter.astro';
 import { contactEmail } from '../../data/contact';
 import { manualHref } from '../../i18n/manual';
-import { localeOf, localePath, localeRoutes, useTranslations } from '../../i18n/ui';
+import { localeOf, localePath, localeRoutes, pageTitle, useTranslations } from '../../i18n/ui';
 import Base from '../../layouts/Base.astro';
 
 export const getStaticPaths = () => localeRoutes();
@@ -37,7 +37,7 @@ const topics = [
 ];
 ---
 
-<Base lang={lang}>
+<Base lang={lang} title={pageTitle(lang, t('contact.title'))} description={t('contact.meta.description')}>
   <section class="slab slab-pale">
     <div class="wrap section-pad letter-wrap">
       <SparkleScatter

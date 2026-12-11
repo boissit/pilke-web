@@ -37,6 +37,20 @@
   fi: 'Ehdot ja tietosuoja'
   en: 'Terms and privacy'
 
+# What a search result and a shared link show for each document, by its slug; see
+# `meta.title` in `site.yaml`. A document's lead with who the company is.
+'legal.meta.tietosuoja.description':
+  fi: 'Pilkkeen tietosuojaseloste: mitä tietoja käsittelemme sinusta, mihin niitä käytetään ja mitä voit vaatia. Rekisterinpitäjä on Perhosia vatsassa Oy.'
+  en: 'Pilke’s privacy policy: what we hold about you, what it is used for, and what you can ask us to do. The controller is Perhosia vatsassa Oy.'
+
+'legal.meta.kayttoehdot.description':
+  fi: 'Pilkkeen käyttöehdot: mihin sitoudut, kun käytät Pilkettä, ja mitä me lupaamme sinulle. Palvelun tarjoaa Perhosia vatsassa Oy.'
+  en: 'Pilke’s terms of use: what you agree to when you use Pilke, and what we promise you. Pilke is provided by Perhosia vatsassa Oy.'
+
+'legal.meta.lapsiturvallisuus.description':
+  fi: 'Pilke on vain täysi-ikäisille, ja lasten seksuaalisella hyväksikäytöllä on nollatoleranssi. Lue, mikä on kiellettyä, miten teet ilmoituksen ja mitä teemme sen jälkeen.'
+  en: 'Pilke is for adults only, with zero tolerance for child sexual abuse and exploitation. What is prohibited, how to report, and what we do about a report.'
+
 'legal.deletion.nav':
   fi: 'Tietojen poisto'
   en: 'Deleting your data'

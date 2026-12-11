@@ -26,7 +26,7 @@ import signatureEsa from '../../assets/meista/allekirjoitus-esa.png';
 import signatureJoonas from '../../assets/meista/allekirjoitus-joonas.png';
 import signatureTuomas from '../../assets/meista/allekirjoitus-tuomas.png';
 import SparkleScatter from '../../components/SparkleScatter.astro';
-import { localeOf, localePath, localeRoutes, useTranslations } from '../../i18n/ui';
+import { localeOf, localePath, localeRoutes, pageTitle, useTranslations } from '../../i18n/ui';
 import Base from '../../layouts/Base.astro';
 
 export const getStaticPaths = () => localeRoutes();
@@ -163,7 +163,7 @@ const groups = (slots: Slot[]) =>
   ].filter((group) => group.slots.length > 0);
 ---
 
-<Base lang={lang} title={t('about.meta.title')} description={t('about.meta.description')}>
+<Base lang={lang} title={pageTitle(lang, t('about.title'))} description={t('about.meta.description')}>
   <PageHead title={t('about.title')} ground="white" lowerSparkles={false}>
     <div class="story one-card">
       <p set:html={emphasis(t('about.story.1'))} />

@@ -15,6 +15,11 @@
   fi: 'Lyhyitä vastauksia yleisimpiin kysymyksiin'
   en: 'Quick answers to the most common questions'
 
+# What a search result and a shared link show; see `meta.title` in `site.yaml`.
+'faq.meta.description':
+  fi: 'Vastauksia yleisimpiin kysymyksiin Pilkkeestä ja sen käytöstä.'
+  en: 'Answers to the most common questions about Pilke and how it works.'
+
 # ──────────────────────────────────────────────────────────────────────────
 # The questions, in the order the page shows them (`faq.order`). The owner's
 # text, reviewed on 2026-11-10. `[text](route)` in an answer is a link to that

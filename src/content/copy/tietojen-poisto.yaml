@@ -23,6 +23,11 @@
   fi: 'Poistat tilisi itse sovelluksesta. Tällä sivulla kerromme, mikä poistuu heti ja mikä jää talteen.'
   en: 'You delete your account yourself, in the app. This page explains what goes straight away and what stays.'
 
+# What a search result and a shared link show; see `meta.title` in `site.yaml`.
+'legal.deletion.meta.description':
+  fi: 'Poistat Pilke-tilisi itse sovelluksen asetuksista. Tällä sivulla kerromme, mikä poistuu heti, mikä jää talteen ja mitä teet, jos et enää pääse sovellukseen.'
+  en: 'You delete your Pilke account yourself, in the app’s settings. This page explains what goes straight away, what stays, and what to do if you can’t get into the app.'
+
 # ──────────────────────────────────────────────────────────────────────────
 # How to delete
 # ──────────────────────────────────────────────────────────────────────────

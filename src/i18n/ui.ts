@@ -94,6 +94,15 @@ export function useTranslations(lang: Lang) {
   };
 }
 
+/**
+ * A page's whole `<title>`: its own heading and the brand, by the pattern in
+ * `site.yaml` (`meta.title.page`, or `meta.title.manual` for the guide's pages).
+ * A soft hyphen in the heading is a break for a narrow column and is dropped.
+ */
+export function pageTitle(lang: Lang, heading: string, pattern: 'page' | 'manual' = 'page'): string {
+  return useTranslations(lang)(`meta.title.${pattern}`).replace('{title}', heading.replace(/\u00ad/g, ''));
+}
+
 /** A language's own name for itself, `Suomi` or `English`, as the language switch reads. */
 export function languageName(lang: Lang): string {
   return useTranslations(lang)('language.name');
