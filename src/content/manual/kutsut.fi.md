@@ -23,7 +23,7 @@ Saapuneet kutsut näet Treffit-sivulla.
 
 ![Saapunut treffikutsu: tarjotut ajat, paikat ja painikkeet Hylkää ja Sovittu!](shot:invitation#timeslot-*,venue-*)
 
-Kun saat kutsun, valitse siitä treffien lopullinen aika (1) ja lopullinen paikka (2) ja paina **Sovittu!**. Jos et halua lähteä, paina **Hylkää**. **Takaisin** sulkee näkymän, mutta kutsu jää odottamaan ja vastausaika kuluu.
+Kun saat kutsun, valitse siitä treffien lopullinen aika (1) ja lopullinen paikka (2) ja paina **Sovittu!**. Jos et pysty tai haluakaan lähteä treffeille, paina **Hylkää**. **Takaisin** sulkee näkymän, mutta kutsu jää odottamaan ja vastausaika kuluu.
 
 ## Vastausaika
 

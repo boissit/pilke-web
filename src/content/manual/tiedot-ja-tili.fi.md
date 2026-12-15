@@ -65,9 +65,9 @@ Voit vahvistaa henkilöllisyytesi uudelleen aikaisintaan viikon kuluttua siitä,
 
 Kirjaudut sisään koodilla, jonka saat tekstiviestinä puhelinnumeroosi. Kirjautuminen on laitekohtainen ja pysyy voimassa {{login.session_days}} päivää siitä, kun viimeksi käytit sovellusta.
 
-### Jos koodia ei kuulu
+### Jos tekstiviestivarmennuskoodia ei kuulu
 
-Koodi on voimassa {{login.code_minutes}} minuuttia. Jos sitä ei kuulu, katso myös viestisovelluksen roskapostikansio: viesti voi tulla lähettäjältä *Tuntematon*, ja puhelin voi siirtää sen roskapostiin. Puolen minuutin kuluttua voit pyytää uuden koodin painamalla **Lähetä uusi koodi**. Jos pyydät monta koodia lyhyessä ajassa, joudut odottamaan hetken, mutta aiempi koodi toimii yhä.
+Varmennuskoodi on voimassa {{login.code_minutes}} minuuttia. Jos sitä ei kuulu, katso myös viestisovelluksen roskapostikansio: viesti voi tulla lähettäjältä *Tuntematon*, ja puhelin voi siirtää sen roskapostiin. Puolen minuutin kuluttua voit pyytää uuden varmennuskoodin painamalla **Lähetä uusi koodi**. Jos pyydät monta varmennuskoodia lyhyessä ajassa, joudut odottamaan hetken, mutta aiempi varmennuskoodi toimii yhä.
 
 **Kirjaudu ulos kaikilta laitteilta** (1) kirjaa sinut ulos jokaiselta laitteelta, myös siltä, mitä käytät napin painalluksen hetkellä.
 

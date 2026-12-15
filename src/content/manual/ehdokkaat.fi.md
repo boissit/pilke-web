@@ -42,7 +42,7 @@ Myös **treffitahti** vaikuttaa. Sen valitset Omien tietojen Ajat-sivulla kohdas
 
 ### Persoonallisuuskysely
 
-Persoonallisuuskyselyssä on {{profile.story_questions}} tilannetta, joissa valitset, mitä tekisit. Vastauksistasi muodostuu kuva persoonallisuudestasi, ja se on yksi asioista, joiden perusteella valitsemme ehdokkaasi. Kun annat palautetta käymistäsi treffeistä, palaute alkaa painaa enemmän kuin kysely, ja ehdotukset osuvat ajan myötä paremmin.
+Persoonallisuuskyselyssä kuvittelet itsesi tilanteisiin, joissa valitset, mitä tekisit. Vastauksistasi muodostuu kuva persoonallisuudestasi, ja se on yksi asioista, joiden perusteella valitsemme ehdokkaasi. Kun annat palautetta käymistäsi treffeistä, palaute alkaa painaa enemmän kuin kysely, ja ehdotukset osuvat ajan myötä paremmin.
 
 Vastauksesi näkyvät vain sinulle. Ehdokkaasi ja treffiparisi eivät näe niitä.
 
