@@ -61,6 +61,6 @@ Jos et jättänyt ilmoitusta treffipaikalla, kerro asiasta treffien jälkeen pal
 
 **En löydä toista paikan päältä.** Jaa sijaintisi kartalla. Toinen saa ilmoituksen, kun olet paikalla, ja näkee sinut kartalla.
 
-**Kauanko treffit kestävät?** Niin kauan kuin haluatte. Treffien ohjeistettu kesto on noin {{date.length_hours}} tuntia.
+**Kauanko treffit kestävät?** Niin kauan kuin haluatte. Treffien ohjeistettu kesto on noin {{date.length_hours}} h.
 
 **Kuka näkee, missä olen?** Vain treffiparisi ja vain silloin, kun jaat sijaintisi. Jakaminen on mahdollista {{sharing.window_minutes}} minuutin ajan treffien alkamisen aikoihin ja vain treffipaikan läheisyydessä.

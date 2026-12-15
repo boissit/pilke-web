@@ -15,7 +15,7 @@ Valitse ehdokkaan kortilta sinulle sopivat ajat ja paikat ja paina **Ehdota!**. 
 
 Valitse kortin yhteisistä ajoista ja paikoista ne, jotka sopivat sinulle. Kutsussa on oltava vähintään {{invitation.min_times_offered}} aika ja vähintään {{invitation.min_venues_offered}} paikka. Lisäksi, jotta kutsun vastaanottajalla on valinnanvaraa, kutsussa on oltava joko vähintään {{invitation.choice_threshold}} paikkaa tai aikaa, esimerkiksi 3 aikaa ja 1 paikka, tai 1 aika ja 2 paikkaa.
 
-Vastaanottaja valitsee tarjoamistasi yhden ajan ja yhden paikan. Treffit alkavat valitun ajan alussa, ja treffien ohjeistettu kesto on {{date.length_hours}} tuntia.
+Vastaanottaja valitsee tarjoamistasi yhden ajan ja yhden paikan. Treffit alkavat valitun ajan alussa, ja treffien ohjeistettu kesto on {{date.length_hours}} h.
 
 ## Kutsuun vastaaminen
 
