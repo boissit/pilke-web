@@ -19,6 +19,14 @@ On a card, a star tells you whose favourite a spot is: {star:mine} is yours, {st
 
 A favourite stays saved if you remove its date area or thing to do from your choices, and works again once you choose them.
 
+## Prices
+
+When you sign up, and later on the Places page of Your details, you choose how much a date may cost at most. Prices are estimates per person. The ready-made options are *On a budget*, *Mid-range* and *Price doesn’t matter*. **Fine-tune** opens a limit for each kind of date.
+
+The price ranges depend on the kind of date. Hanging out, for example, is always free, so its limit can't be changed.
+
+A match's card only shows places whose price fits both your limits. If there's no such place, you're not each other's matches. The looser your limits, the more matches you get.
+
 ## Why these people
 
 A match has to meet all of these. Each one is checked both ways, so you have to fit their preferences too.
@@ -32,7 +40,13 @@ A match has to meet all of these. Each one is checked both ways, so you have to 
 
 **How often you date** counts too. You choose it on the Times page of Your details, under *How often would you like to go on a date?* If a match chose *Once a week*, they're suggested for times before their latest upcoming date, or at least {{matching.pace_weekly_days}} days after it. With *Once every two weeks*, the gap is {{matching.pace_fortnightly_days}} days. When you look for matches yourself, times that fit your own pace come first.
 
-Your personality quiz answers are the starting point for finding your matches. Later on, the feedback you give after your dates steers us towards the matches who suit you best.
+### The personality quiz
+
+In the personality quiz, you imagine yourself in situations and choose what you'd do. Your answers build a picture of your personality, and it's one of the things we use to choose your matches. As you give feedback on your dates, the feedback starts to count for more than the quiz, and the suggestions get better over time.
+
+Only you can see your answers. Your matches and your dates can't.
+
+If no option fits you exactly, pick the closest one. You can retake the quiz later on the Questions page.
 
 ## Why someone stops showing up
 

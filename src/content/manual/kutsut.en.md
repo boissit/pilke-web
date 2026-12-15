@@ -5,15 +5,25 @@ order: 50
 draft: false
 ---
 
+## Sending an invite
+
+Press **Find a date!** on the Dates page. Check your calendar once more, and when you then press **Find a date**, {{petals.set_cost}} sparks are spent and you see {{candidates.per_set}} matches. See [Who you're shown](/en/guide/ehdokkaat).
+
+Pick the times and places that suit you on a match's card and press **Send invite**. The invite goes straight away, and the person who gets it has {{invitation.answer_hours}} hours to answer.
+
 ## What goes in an invite
 
 Pick the times and places on the card that suit you. An invite needs at least {{invitation.min_times_offered}} time and at least {{invitation.min_venues_offered}} place. So that whoever gets it has a choice, it also needs at least {{invitation.choice_threshold}} places or times, for example 3 times and 1 place, or 1 time and 2 places.
 
 The person who gets it picks one of your times and one place. The date starts at the beginning of the chosen time, and the suggested length of a date is {{date.length_hours}} hour.
 
+## Answering an invite
+
+Invites you've received are on the Dates page.
+
 ![An invite received: the times and places offered, and the Decline and It's a date! buttons](shot:invitation#timeslot-*,venue-*)
 
-When you get an invite, pick the final time (1) and the final place (2) for the date. **Back** closes the screen, but the invite stays open and the clock keeps running.
+When you get an invite, pick the final time (1) and the final place (2) for the date and press **It's a date!**. If you can't make it or don't want to go after all, press **Decline**. **Back** closes the screen, but the invite stays open and the clock keeps running.
 
 ## How long you have to answer
 

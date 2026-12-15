@@ -65,6 +65,10 @@ Once you've cancelled the verification, you can verify your identity again after
 
 You sign in with a code you get by text message to your phone number. Signing in is per device, and it lasts {{login.session_days}} days from when you last used the app.
 
+### If your confirmation code doesn't arrive
+
+The confirmation code is valid for {{login.code_minutes}} minutes. If it doesn't arrive, check your messaging app's spam folder too: the message may come from a sender called *Tuntematon* (Finnish for *unknown*), and your phone may move it to spam. After half a minute, you can ask for a new confirmation code by pressing **Send a new code**. If you ask for several codes in a short time, you'll have to wait a moment, but the last confirmation code still works.
+
 **Sign out on all devices** (1) signs you out everywhere, including the one you're using when you press it.
 
 **Delete account** (2) deletes your account straight away. You can't undo this.
