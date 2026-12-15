@@ -59,3 +59,9 @@ A row shows your date's photo and name, and when and where you met. If you swapp
 ## If something went wrong
 
 If you felt unsafe on the date, tap *I felt unsafe* at the top of the questions. See also [Safety](/en/guide/turvallisuus).
+
+## Your next dates
+
+Once you've given feedback, the round starts again. Keep your calendar up to date, so you find new matches and others find you. See [Your free times](/en/guide/vapaat-ajat). When you have {{petals.set_cost}} sparks, you can press **Find a date!** again.
+
+If you both want to meet again, see [Meeting again](#meeting-again).
