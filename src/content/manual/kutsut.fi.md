@@ -5,15 +5,25 @@ order: 50
 draft: false
 ---
 
+## Kutsun lähettäminen
+
+Paina Treffit-sivulla **Löydä treffit!**. Tarkista vielä kalenterisi, ja kun painat seuraavaksi **Löydä treffit**, {{petals.set_cost}} kipinää kuluu ja näet {{candidates.per_set}} ehdokasta. Katso [Ketä sinulle näytetään](/ohje/ehdokkaat).
+
+Valitse ehdokkaan kortilta sinulle sopivat ajat ja paikat ja paina **Ehdota!**. Kutsu lähtee heti, ja vastaanottajalla on {{invitation.answer_hours}} tuntia aikaa vastata.
+
 ## Mitä kutsuun kuuluu
 
 Valitse kortin yhteisistä ajoista ja paikoista ne, jotka sopivat sinulle. Kutsussa on oltava vähintään {{invitation.min_times_offered}} aika ja vähintään {{invitation.min_venues_offered}} paikka. Lisäksi, jotta kutsun vastaanottajalla on valinnanvaraa, kutsussa on oltava joko vähintään {{invitation.choice_threshold}} paikkaa tai aikaa, esimerkiksi 3 aikaa ja 1 paikka, tai 1 aika ja 2 paikkaa.
 
 Vastaanottaja valitsee tarjoamistasi yhden ajan ja yhden paikan. Treffit alkavat valitun ajan alussa, ja treffien ohjeistettu kesto on {{date.length_hours}} tuntia.
 
+## Kutsuun vastaaminen
+
+Saapuneet kutsut näet Treffit-sivulla.
+
 ![Saapunut treffikutsu: tarjotut ajat, paikat ja painikkeet Hylkää ja Sovittu!](shot:invitation#timeslot-*,venue-*)
 
-Kun saat kutsun, valitse siitä treffien lopullinen aika (1) ja lopullinen paikka (2). **Takaisin** sulkee näkymän, mutta kutsu jää odottamaan ja vastausaika kuluu.
+Kun saat kutsun, valitse siitä treffien lopullinen aika (1) ja lopullinen paikka (2) ja paina **Sovittu!**. Jos et halua lähteä, paina **Hylkää**. **Takaisin** sulkee näkymän, mutta kutsu jää odottamaan ja vastausaika kuluu.
 
 ## Vastausaika
 

@@ -19,6 +19,14 @@ Kortilla tähti kertoo, kenen suosikki paikka on: {star:mine} on suosikkisi, {st
 
 Suosikki pysyy tallessa, vaikka poistaisit sen treffialueen tai treffiaktiviteetin valinnoistasi, ja toimii taas, kun valitset ne uudelleen.
 
+## Hinnat
+
+Valitset rekisteröityessä ja myöhemmin Omien tietojen Paikat-sivulla, paljonko treffit saavat enintään maksaa. Hinnat ovat arvioita yhtä henkeä kohden. Valmiit vaihtoehdot ovat *Edullisesti*, *Kohtuuhintaisesti* ja *Hinta ei ratkaise*. **Tarkenna** avaa ylärajan jokaiselle treffityypille erikseen.
+
+Hintaluokat riippuvat treffityypistä. Esimerkiksi hengailu on aina ilmaista, joten sen ylärajaa ei voi muuttaa.
+
+Ehdokkaan kortille tulee vain paikkoja, joiden hinta sopii teidän molempien ylärajoihin. Jos sellaista paikkaa ei ole, ette ole toistenne ehdokkaita. Mitä väljemmät ylärajat, sitä enemmän ehdokkaita.
+
 ## Miksi juuri nämä ihmiset
 
 Ehdokkaan pitää täyttää kaikki nämä ehdot. Ne tarkistetaan molempiin suuntiin, joten myös sinun pitää sopia hänen toiveisiinsa.
@@ -32,7 +40,13 @@ Ehdokkaan pitää täyttää kaikki nämä ehdot. Ne tarkistetaan molempiin suun
 
 Myös **treffitahti** vaikuttaa. Sen valitset Omien tietojen Ajat-sivulla kohdassa *Kuinka usein haluaisit käydä treffeillä?* Jos ehdokas on valinnut *Kerran viikossa*, hänelle ehdotetaan aikoja ennen hänen viimeisimpiä sovittuja treffejään tai aikaisintaan {{matching.pace_weekly_days}} päivää niiden jälkeen. Valinnalla *Kerran kahdessa viikossa* väli on {{matching.pace_fortnightly_days}} päivää. Kun itse etsit ehdokkaita, omaan tahtiisi sopivat ajat näytetään ensin.
 
-Persoonallisuuskyselyn vastaukset toimivat pohjana treffiehdokkaiden löytämiseen. Myöhemmin treffien jälkeinen treffipalaute ohjaa sopivimpien ehdokkaiden löytämistä.
+### Persoonallisuuskysely
+
+Persoonallisuuskyselyssä on {{profile.story_questions}} tilannetta, joissa valitset, mitä tekisit. Vastauksistasi muodostuu kuva persoonallisuudestasi, ja se on yksi asioista, joiden perusteella valitsemme ehdokkaasi. Kun annat palautetta käymistäsi treffeistä, palaute alkaa painaa enemmän kuin kysely, ja ehdotukset osuvat ajan myötä paremmin.
+
+Vastauksesi näkyvät vain sinulle. Ehdokkaasi ja treffiparisi eivät näe niitä.
+
+Jos mikään vaihtoehto ei osu täysin kohdalleen, valitse lähin. Voit tehdä kyselyn myöhemmin uudelleen Kysymykset-sivulla.
 
 ## Miksi joku ei tule enää vastaan
 

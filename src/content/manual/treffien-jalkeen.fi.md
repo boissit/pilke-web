@@ -59,3 +59,9 @@ Rivillä on treffiparisi kuva ja nimi sekä treffien aika ja paikka. Jos vaihdoi
 ## Jos jokin meni pieleen
 
 Jos olosi oli treffeillä turvaton, napauta kyselyn yläreunassa *Koin oloni turvattomaksi*. Katso myös [Turvallisuus](/ohje/turvallisuus).
+
+## Seuraavat treffit
+
+Palautteen jälkeen kierros alkaa alusta. Pidä kalenterisi ajan tasalla, niin löydät uusia ehdokkaita ja muut löytävät sinut. Katso [Vapaat aikasi](/ohje/vapaat-ajat). Kun sinulla on {{petals.set_cost}} kipinää, voit painaa taas **Löydä treffit!**.
+
+Jos haluatte molemmat tavata uudelleen, katso [Tapaatteko uudelleen](#tapaatteko-uudelleen).

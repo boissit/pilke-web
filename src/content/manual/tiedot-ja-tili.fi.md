@@ -65,6 +65,10 @@ Voit vahvistaa henkilöllisyytesi uudelleen aikaisintaan viikon kuluttua siitä,
 
 Kirjaudut sisään koodilla, jonka saat tekstiviestinä puhelinnumeroosi. Kirjautuminen on laitekohtainen ja pysyy voimassa {{login.session_days}} päivää siitä, kun viimeksi käytit sovellusta.
 
+### Jos koodia ei kuulu
+
+Koodi on voimassa {{login.code_minutes}} minuuttia. Jos sitä ei kuulu, katso myös viestisovelluksen roskapostikansio: viesti voi tulla lähettäjältä *Tuntematon*, ja puhelin voi siirtää sen roskapostiin. Puolen minuutin kuluttua voit pyytää uuden koodin painamalla **Lähetä uusi koodi**. Jos pyydät monta koodia lyhyessä ajassa, joudut odottamaan hetken, mutta aiempi koodi toimii yhä.
+
 **Kirjaudu ulos kaikilta laitteilta** (1) kirjaa sinut ulos jokaiselta laitteelta, myös siltä, mitä käytät napin painalluksen hetkellä.
 
 **Poista tili** (2) poistaa tilisi heti. Poistoa ei voi perua.
