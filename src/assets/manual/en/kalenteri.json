@@ -1,8 +1,8 @@
 {
   "name": "kalenteri",
   "language": "en",
-  "commit": "ecac332bf0902d099ca76e79846697398294947e-dirty",
-  "takenAt": "2026-11-10T12:35:36Z",
+  "commit": "6e07902edbee7d65b436aa46d49a3780b9055b0d-dirty",
+  "takenAt": "2026-12-31T11:11:47Z",
   "screen": {
     "width": 1080,
     "height": 2280
@@ -21,28 +21,34 @@
       "height": 55
     },
     "calendar-density": {
-      "x": 408,
-      "y": 374,
+      "x": 409,
+      "y": 425,
       "width": 318,
-      "height": 141
+      "height": 143
     },
     "calendar-block-0": {
-      "x": 735,
-      "y": 523,
+      "x": 417,
+      "y": 576,
       "width": 304,
-      "height": 417
+      "height": 416
     },
     "calendar-block-1": {
-      "x": 417,
-      "y": 666,
+      "x": 735,
+      "y": 1005,
       "width": 304,
-      "height": 273
+      "height": 416
     },
     "calendar-block-2": {
       "x": 735,
-      "y": 1382,
+      "y": 1578,
       "width": 304,
-      "height": 417
+      "height": 334
+    },
+    "calendar-block-3": {
+      "x": 417,
+      "y": 1721,
+      "width": 304,
+      "height": 191
     }
   }
 }

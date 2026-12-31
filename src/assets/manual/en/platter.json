@@ -1,90 +1,102 @@
 {
   "name": "platter",
   "language": "en",
-  "commit": "ecac332bf0902d099ca76e79846697398294947e-dirty",
-  "takenAt": "2026-11-10T12:51:41Z",
+  "commit": "6e07902edbee7d65b436aa46d49a3780b9055b0d-dirty",
+  "takenAt": "2026-12-31T11:24:02Z",
   "screen": {
     "width": 1080,
     "height": 2280
   },
   "elements": {
+    "carousel-content-container": {
+      "x": 0,
+      "y": 281,
+      "width": 1080,
+      "height": 1724
+    },
     "__CAROUSEL_ITEM_0__": {
       "x": 0,
-      "y": 342,
+      "y": 367,
       "width": 109,
-      "height": 1602
-    },
-    "__CAROUSEL_ITEM_1__": {
-      "x": 0,
-      "y": 253,
-      "width": 1080,
-      "height": 1780
+      "height": 1552
     },
     "__CAROUSEL_ITEM_2__": {
       "x": 972,
-      "y": 342,
+      "y": 367,
       "width": 108,
-      "height": 1602
+      "height": 1552
+    },
+    "__CAROUSEL_ITEM_1__": {
+      "x": 0,
+      "y": 281,
+      "width": 1080,
+      "height": 1724
     },
     "card-map-toggle": {
       "x": 0,
-      "y": 390,
+      "y": 415,
+      "width": 6,
+      "height": 52
+    },
+    "card-open": {
+      "x": 1074,
+      "y": 415,
       "width": 6,
       "height": 52
     },
     "propose": {
       "x": 287,
-      "y": 1803,
+      "y": 1776,
       "width": 505,
       "height": 172
     },
     "timeslot-chip-0": {
       "x": 126,
-      "y": 1052,
+      "y": 1025,
       "width": 389,
       "height": 121
     },
     "timeslot-chip-1": {
       "x": 126,
-      "y": 1173,
+      "y": 1146,
       "width": 389,
       "height": 121
     },
     "timeslot-chip-2": {
       "x": 126,
-      "y": 1294,
+      "y": 1267,
       "width": 389,
       "height": 121
     },
     "timeslot-chip-3": {
       "x": 126,
-      "y": 1415,
+      "y": 1388,
       "width": 389,
       "height": 121
     },
     "timeslot-chip-4": {
       "x": 126,
-      "y": 1536,
+      "y": 1509,
       "width": 389,
       "height": 121
     },
     "activity-chip-0": {
       "x": 565,
-      "y": 1052,
+      "y": 1025,
       "width": 389,
-      "height": 121
+      "height": 128
     },
     "activity-chip-1": {
       "x": 565,
-      "y": 1173,
+      "y": 1153,
       "width": 389,
-      "height": 121
+      "height": 133
     },
     "activity-chip-2": {
       "x": 565,
-      "y": 1294,
+      "y": 1286,
       "width": 389,
-      "height": 121
+      "height": 133
     }
   }
 }

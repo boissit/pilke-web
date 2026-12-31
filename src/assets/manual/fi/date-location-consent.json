@@ -1,8 +1,8 @@
 {
   "name": "date-location-consent",
   "language": "fi",
-  "commit": "ac56ecd612ecea10a158c7534df88b61574faec3-dirty",
-  "takenAt": "2026-11-04T08:26:59Z",
+  "commit": "a198e5dd871cdfc09507c5cfc592970ffce01268-dirty",
+  "takenAt": "2026-12-31T12:13:56Z",
   "screen": {
     "width": 1080,
     "height": 2280
@@ -10,21 +10,21 @@
   "elements": {
     "meet-up-disclose-cancel": {
       "x": 122,
-      "y": 1352,
+      "y": 1405,
       "width": 340,
       "height": 172
     },
     "meet-up-disclose-confirm": {
       "x": 504,
-      "y": 1352,
+      "y": 1405,
       "width": 454,
       "height": 172
     },
     "meet-up-disclose-body": {
       "x": 122,
-      "y": 842,
+      "y": 789,
       "width": 836,
-      "height": 477
+      "height": 583
     }
   }
 }

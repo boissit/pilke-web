@@ -1,8 +1,8 @@
 {
   "name": "date",
   "language": "fi",
-  "commit": "ac56ecd612ecea10a158c7534df88b61574faec3-dirty",
-  "takenAt": "2026-11-04T06:55:10Z",
+  "commit": "a198e5dd871cdfc09507c5cfc592970ffce01268-dirty",
+  "takenAt": "2026-12-31T12:10:57Z",
   "screen": {
     "width": 1080,
     "height": 2280
@@ -14,53 +14,65 @@
       "width": 1080,
       "height": 2280
     },
+    "map-attribution": {
+      "x": 33,
+      "y": 749,
+      "width": 264,
+      "height": 66
+    },
     "date-map-directions": {
       "x": 784,
-      "y": 832,
+      "y": 722,
       "width": 263,
       "height": 137
     },
     "sheet-card": {
       "x": 33,
-      "y": 1054,
+      "y": 944,
       "width": 1014,
-      "height": 264
+      "height": 266
     },
     "agreed-time": {
       "x": 341,
-      "y": 1240,
+      "y": 1132,
       "width": 682,
       "height": 52
     },
     "meet-up-block": {
       "x": 33,
-      "y": 1362,
+      "y": 1254,
       "width": 1014,
       "height": 518
     },
     "meet-up-explainer": {
       "x": 992,
-      "y": 1368,
+      "y": 1260,
       "width": 55,
       "height": 55
     },
+    "report-block-open": {
+      "x": 390,
+      "y": 2043,
+      "width": 300,
+      "height": 53
+    },
     "meet-up-status": {
       "x": 228,
-      "y": 1575,
+      "y": 1467,
       "width": 778,
       "height": 53
     },
     "meet-up-own-status": {
       "x": 228,
-      "y": 1779,
+      "y": 1671,
       "width": 448,
       "height": 53
     },
     "meet-up-reveal": {
       "x": 709,
-      "y": 1713,
+      "y": 1605,
       "width": 297,
-      "height": 137
+      "height": 138
     }
   }
 }

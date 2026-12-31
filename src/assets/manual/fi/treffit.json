@@ -1,8 +1,8 @@
 {
   "name": "treffit",
   "language": "fi",
-  "commit": "ac56ecd612ecea10a158c7534df88b61574faec3-dirty",
-  "takenAt": "2026-11-04T07:01:11Z",
+  "commit": "a198e5dd871cdfc09507c5cfc592970ffce01268-dirty",
+  "takenAt": "2026-12-31T12:22:42Z",
   "screen": {
     "width": 1080,
     "height": 2280
@@ -13,18 +13,6 @@
       "y": 121,
       "width": 326,
       "height": 117
-    },
-    "tip-bank": {
-      "x": 33,
-      "y": 1741,
-      "width": 197,
-      "height": 176
-    },
-    "find-dates": {
-      "x": 487,
-      "y": 1745,
-      "width": 560,
-      "height": 172
     },
     "balance-counter": {
       "x": 721,
@@ -38,11 +26,29 @@
       "width": 326,
       "height": 117
     },
-    "open-date-history": {
+    "find-card": {
       "x": 33,
-      "y": 1305,
+      "y": 1309,
       "width": 1014,
-      "height": 121
+      "height": 636
+    },
+    "find-card-edit-times": {
+      "x": 724,
+      "y": 1493,
+      "width": 271,
+      "height": 74
+    },
+    "find-card-hold": {
+      "x": 85,
+      "y": 1691,
+      "width": 910,
+      "height": 106
+    },
+    "find-dates": {
+      "x": 85,
+      "y": 1808,
+      "width": 910,
+      "height": 137
     },
     "balance-sparks": {
       "x": 721,
@@ -68,17 +74,17 @@
       "width": 63,
       "height": 63
     },
-    "match-card-954": {
+    "match-card-1474": {
       "x": 33,
       "y": 466,
       "width": 1014,
-      "height": 308
+      "height": 310
     },
-    "match-card-953": {
+    "match-card-1473": {
       "x": 33,
-      "y": 954,
+      "y": 956,
       "width": 1014,
-      "height": 263
+      "height": 265
     }
   }
 }

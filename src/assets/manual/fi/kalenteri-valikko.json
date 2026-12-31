@@ -1,8 +1,8 @@
 {
   "name": "kalenteri-valikko",
   "language": "fi",
-  "commit": "ac56ecd612ecea10a158c7534df88b61574faec3-dirty",
-  "takenAt": "2026-11-04T07:03:16Z",
+  "commit": "6e07902edbee7d65b436aa46d49a3780b9055b0d-dirty",
+  "takenAt": "2026-12-31T10:56:08Z",
   "screen": {
     "width": 1080,
     "height": 2280
@@ -45,14 +45,14 @@
       "height": 55
     },
     "calendar-density": {
-      "x": 408,
-      "y": 683,
-      "width": 317,
+      "x": 409,
+      "y": 750,
+      "width": 318,
       "height": 143
     },
     "calendar-block-0": {
-      "x": 99,
-      "y": 715,
+      "x": 100,
+      "y": 1186,
       "width": 304,
       "height": 273
     }

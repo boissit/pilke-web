@@ -1,8 +1,8 @@
 {
   "name": "invitation",
   "language": "en",
-  "commit": "ecac332bf0902d099ca76e79846697398294947e-dirty",
-  "takenAt": "2026-11-10T12:53:30Z",
+  "commit": "6e07902edbee7d65b436aa46d49a3780b9055b0d-dirty",
+  "takenAt": "2026-12-31T11:25:03Z",
   "screen": {
     "width": 1080,
     "height": 2280
@@ -20,89 +20,89 @@
       "width": 1080,
       "height": 2280
     },
+    "map-attribution": {
+      "x": 33,
+      "y": 587,
+      "width": 264,
+      "height": 66
+    },
     "sheet-card": {
       "x": 33,
-      "y": 782,
+      "y": 771,
       "width": 1014,
-      "height": 222
+      "height": 224
     },
     "deadline-hours": {
       "x": 341,
-      "y": 906,
+      "y": 897,
       "width": 454,
       "height": 74
     },
     "invitation-explainer": {
       "x": 992,
-      "y": 1044,
+      "y": 1035,
       "width": 55,
       "height": 55
     },
-    "invitation-decline": {
-      "x": 33,
-      "y": 1992,
-      "width": 152,
-      "height": 59
-    },
     "invitation-back": {
       "x": 377,
-      "y": 1935,
+      "y": 2118,
       "width": 241,
-      "height": 172
+      "height": 22
     },
     "invitation-accept": {
       "x": 651,
-      "y": 1935,
+      "y": 2118,
       "width": 396,
-      "height": 172
+      "height": 22
     },
     "timeslot-0": {
       "x": 41,
-      "y": 1146,
-      "width": 329,
+      "y": 1137,
+      "width": 499,
       "height": 148
     },
     "timeslot-1": {
-      "x": 370,
-      "y": 1146,
-      "width": 334,
+      "x": 540,
+      "y": 1137,
+      "width": 499,
       "height": 148
     },
     "timeslot-2": {
-      "x": 704,
-      "y": 1146,
-      "width": 335,
+      "x": 41,
+      "y": 1292,
+      "width": 499,
       "height": 148
     },
     "timeslot-3": {
-      "x": 41,
-      "y": 1301,
-      "width": 329,
+      "x": 540,
+      "y": 1292,
+      "width": 499,
       "height": 148
     },
     "timeslot-4": {
-      "x": 370,
-      "y": 1301,
-      "width": 334,
+      "x": 41,
+      "y": 1446,
+      "width": 499,
       "height": 148
     },
     "venue-0": {
       "x": 41,
-      "y": 1498,
+      "y": 1643,
       "width": 998,
-      "height": 132
+      "height": 141
     },
     "venue-1": {
       "x": 41,
-      "y": 1630,
+      "y": 1784,
       "width": 998,
-      "height": 132
+      "height": 146
     },
     "venue-2": {
       "x": 41,
-      "y": 1762,
+      "y": 1931,
       "width": 998,
-      "height": 132
+      "height": 147
     }
   }
 }

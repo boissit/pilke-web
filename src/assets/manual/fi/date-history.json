@@ -1,8 +1,8 @@
 {
   "name": "date-history",
   "language": "fi",
-  "commit": "7c443097005113e81b41c1277411a7814760d476-dirty",
-  "takenAt": "2026-11-08T08:00:25Z",
+  "commit": "6e07902edbee7d65b436aa46d49a3780b9055b0d-dirty",
+  "takenAt": "2026-12-31T11:07:17Z",
   "screen": {
     "width": 1080,
     "height": 2280
@@ -26,39 +26,39 @@
       "width": 428,
       "height": 172
     },
-    "date-history-row-1030": {
+    "date-history-row-1449": {
       "x": 33,
       "y": 292,
       "width": 1014,
-      "height": 349
+      "height": 351
     },
     "date-history-row": {
       "x": 33,
       "y": 292,
       "width": 1014,
-      "height": 349
+      "height": 351
     },
-    "date-history-row-1031": {
+    "date-history-row-1450": {
       "x": 33,
-      "y": 674,
+      "y": 676,
       "width": 1014,
-      "height": 263
+      "height": 265
     },
-    "date-history-row-1032": {
+    "date-history-row-1451": {
       "x": 33,
-      "y": 970,
+      "y": 974,
       "width": 1014,
-      "height": 264
+      "height": 265
     },
-    "date-history-row-1030-number": {
+    "date-history-row-1449-number": {
       "x": 341,
-      "y": 542,
+      "y": 544,
       "width": 422,
       "height": 74
     },
     "date-history-row-number": {
       "x": 341,
-      "y": 542,
+      "y": 544,
       "width": 422,
       "height": 74
     }
