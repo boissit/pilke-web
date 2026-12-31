@@ -1,8 +1,8 @@
 {
   "name": "asetukset-ilmoitukset",
   "language": "en",
-  "commit": "ecac332bf0902d099ca76e79846697398294947e-dirty",
-  "takenAt": "2026-11-10T13:27:13Z",
+  "commit": "a198e5dd871cdfc09507c5cfc592970ffce01268-dirty",
+  "takenAt": "2026-12-31T12:45:50Z",
   "screen": {
     "width": 1080,
     "height": 2280
@@ -10,135 +10,135 @@
   "elements": {
     "notification-reveal_prompt-push": {
       "x": 629,
-      "y": 312,
+      "y": 526,
       "width": 209,
       "height": 121
     },
     "notification-reveal_prompt-email": {
       "x": 838,
-      "y": 312,
+      "y": 526,
       "width": 209,
       "height": 121
     },
     "notification-party_arrived-push": {
       "x": 629,
-      "y": 433,
+      "y": 647,
       "width": 209,
       "height": 121
     },
     "notification-party_arrived-email": {
       "x": 838,
-      "y": 433,
+      "y": 647,
       "width": 209,
       "height": 121
     },
     "notification-date_cancelled-push": {
       "x": 629,
-      "y": 554,
+      "y": 768,
       "width": 209,
       "height": 121
     },
     "notification-date_cancelled-email": {
       "x": 838,
-      "y": 554,
+      "y": 768,
       "width": 209,
       "height": 121
     },
     "notification-new_date-push": {
       "x": 629,
-      "y": 883,
+      "y": 1097,
       "width": 209,
       "height": 121
     },
     "notification-new_date-email": {
       "x": 838,
-      "y": 883,
+      "y": 1097,
       "width": 209,
       "height": 121
     },
     "notification-date_accepted-push": {
       "x": 629,
-      "y": 1004,
+      "y": 1218,
       "width": 209,
       "height": 121
     },
     "notification-date_accepted-email": {
       "x": 838,
-      "y": 1004,
+      "y": 1218,
       "width": 209,
       "height": 121
     },
     "notification-date_declined-push": {
       "x": 629,
-      "y": 1125,
+      "y": 1339,
       "width": 209,
       "height": 121
     },
     "notification-date_declined-email": {
       "x": 838,
-      "y": 1125,
+      "y": 1339,
       "width": 209,
       "height": 121
     },
     "notification-date_withdrawn-push": {
       "x": 629,
-      "y": 1246,
+      "y": 1460,
       "width": 209,
       "height": 121
     },
     "notification-date_withdrawn-email": {
       "x": 838,
-      "y": 1246,
+      "y": 1460,
       "width": 209,
       "height": 121
     },
     "notification-date_expiring-push": {
       "x": 629,
-      "y": 1367,
+      "y": 1581,
       "width": 209,
       "height": 121
     },
     "notification-date_expiring-email": {
       "x": 838,
-      "y": 1367,
+      "y": 1581,
       "width": 209,
       "height": 121
     },
     "notification-date_expired-push": {
       "x": 629,
-      "y": 1488,
+      "y": 1702,
       "width": 209,
       "height": 121
     },
     "notification-date_expired-email": {
       "x": 838,
-      "y": 1488,
+      "y": 1702,
       "width": 209,
       "height": 121
     },
     "notification-date_reminder-push": {
       "x": 629,
-      "y": 1609,
+      "y": 1823,
       "width": 209,
       "height": 121
     },
     "notification-date_reminder-email": {
       "x": 838,
-      "y": 1609,
+      "y": 1823,
       "width": 209,
       "height": 121
     },
     "notification-post_date-push": {
       "x": 629,
-      "y": 1730,
+      "y": 1944,
       "width": 209,
-      "height": 121
+      "height": 1
     },
     "notification-post_date-email": {
       "x": 838,
-      "y": 1730,
+      "y": 1944,
       "width": 209,
-      "height": 121
+      "height": 1
     }
   }
 }

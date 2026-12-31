@@ -1,8 +1,8 @@
 {
   "name": "date-history-open",
   "language": "fi",
-  "commit": "7c443097005113e81b41c1277411a7814760d476-dirty",
-  "takenAt": "2026-11-08T08:00:08Z",
+  "commit": "6e07902edbee7d65b436aa46d49a3780b9055b0d-dirty",
+  "takenAt": "2026-12-31T11:06:40Z",
   "screen": {
     "width": 1080,
     "height": 2280
@@ -13,18 +13,6 @@
       "y": 121,
       "width": 326,
       "height": 117
-    },
-    "tip-bank": {
-      "x": 33,
-      "y": 1741,
-      "width": 197,
-      "height": 176
-    },
-    "find-dates": {
-      "x": 487,
-      "y": 1745,
-      "width": 560,
-      "height": 172
     },
     "balance-counter": {
       "x": 721,
@@ -38,33 +26,27 @@
       "width": 326,
       "height": 117
     },
-    "dates-next-steps": {
+    "find-card": {
       "x": 33,
       "y": 374,
       "width": 1014,
-      "height": 607
+      "height": 945
     },
-    "next-step-lever-done": {
-      "x": 74,
-      "y": 510,
-      "width": 932,
-      "height": 132
+    "find-card-edit-times": {
+      "x": 675,
+      "y": 762,
+      "width": 271,
+      "height": 74
     },
-    "next-step-allow-done": {
-      "x": 74,
-      "y": 653,
-      "width": 932,
-      "height": 132
-    },
-    "next-step-find": {
-      "x": 74,
-      "y": 796,
-      "width": 932,
-      "height": 132
+    "find-dates": {
+      "x": 96,
+      "y": 1083,
+      "width": 888,
+      "height": 172
     },
     "open-date-history": {
       "x": 33,
-      "y": 1068,
+      "y": 1406,
       "width": 1014,
       "height": 121
     },
@@ -91,6 +73,12 @@
       "y": 151,
       "width": 63,
       "height": 63
+    },
+    "tip-bank": {
+      "x": 33,
+      "y": 1527,
+      "width": 1014,
+      "height": 121
     }
   }
 }

@@ -1,8 +1,8 @@
 {
   "name": "feedback",
   "language": "en",
-  "commit": "5cf8d6342ef1802a79b37fef646687291d70b1cb-dirty",
-  "takenAt": "2026-11-20T07:47:13Z",
+  "commit": "aec2681b6a65af78587285ed5013c8c15dcd18fe-dirty",
+  "takenAt": "2026-12-31T13:03:04Z",
   "screen": {
     "width": 1080,
     "height": 2280
@@ -10,13 +10,13 @@
   "elements": {
     "feedback-progress": {
       "x": 33,
-      "y": 403,
+      "y": 405,
       "width": 282,
       "height": 53
     },
     "feedback-unsafe": {
       "x": 833,
-      "y": 403,
+      "y": 405,
       "width": 214,
       "height": 53
     },
@@ -34,31 +34,31 @@
     },
     "feedback": {
       "x": 33,
-      "y": 636,
+      "y": 638,
       "width": 1014,
       "height": 445
     },
     "feedback-didnt-happen": {
       "x": 33,
-      "y": 1115,
+      "y": 1117,
       "width": 477,
       "height": 92
     },
     "feedback-option-0": {
       "x": 41,
-      "y": 644,
+      "y": 646,
       "width": 998,
       "height": 143
     },
     "feedback-option-1": {
       "x": 41,
-      "y": 787,
+      "y": 789,
       "width": 998,
       "height": 143
     },
     "feedback-option-2": {
       "x": 41,
-      "y": 930,
+      "y": 932,
       "width": 998,
       "height": 143
     }

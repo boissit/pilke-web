@@ -1,8 +1,8 @@
 {
   "name": "kalenteri-menot",
   "language": "en",
-  "commit": "2f43954f3f36e5bcce1c7b635d6dc6f12f0ee672-dirty",
-  "takenAt": "2026-11-10T11:33:20Z",
+  "commit": "b0c5281528a149ecdd01732502157b103d7aed51-dirty",
+  "takenAt": "2026-12-31T11:33:41Z",
   "screen": {
     "width": 1080,
     "height": 2280
@@ -22,49 +22,49 @@
     },
     "calendar-density": {
       "x": 726,
-      "y": 960,
-      "width": 317,
+      "y": 779,
+      "width": 318,
       "height": 143
     },
     "calendar-block-0": {
       "x": 417,
-      "y": 610,
+      "y": 572,
       "width": 304,
       "height": 416
     },
     "calendar-block-1": {
       "x": 735,
-      "y": 681,
+      "y": 643,
       "width": 304,
       "height": 130
     },
     "calendar-block-2": {
-      "x": 99,
-      "y": 753,
+      "x": 100,
+      "y": 715,
       "width": 304,
       "height": 202
     },
     "calendar-block-3": {
       "x": 735,
-      "y": 1111,
+      "y": 1073,
       "width": 304,
       "height": 416
     },
     "calendar-block-4": {
       "x": 417,
-      "y": 1254,
+      "y": 1216,
       "width": 304,
       "height": 202
     },
     "calendar-block-5": {
-      "x": 99,
-      "y": 1397,
+      "x": 100,
+      "y": 1359,
       "width": 304,
       "height": 416
     },
     "calendar-block-6": {
       "x": 417,
-      "y": 1612,
+      "y": 1574,
       "width": 304,
       "height": 273
     }

@@ -1,8 +1,8 @@
 {
   "name": "date-noshow-not-at-venue",
   "language": "en",
-  "commit": "ecac332bf0902d099ca76e79846697398294947e-dirty",
-  "takenAt": "2026-11-10T14:03:54Z",
+  "commit": "a198e5dd871cdfc09507c5cfc592970ffce01268-dirty",
+  "takenAt": "2026-12-31T12:38:54Z",
   "screen": {
     "width": 1080,
     "height": 2280
@@ -14,17 +14,23 @@
       "width": 1080,
       "height": 2280
     },
+    "map-attribution": {
+      "x": 33,
+      "y": 1096,
+      "width": 264,
+      "height": 66
+    },
     "date-map-directions": {
       "x": 684,
-      "y": 1071,
+      "y": 1069,
       "width": 363,
       "height": 137
     },
     "sheet-card": {
       "x": 33,
-      "y": 1293,
+      "y": 1291,
       "width": 1014,
-      "height": 263
+      "height": 265
     },
     "agreed-time": {
       "x": 341,

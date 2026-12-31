@@ -1,8 +1,8 @@
 {
   "name": "kalenteri-toistuva",
   "language": "en",
-  "commit": "ecac332bf0902d099ca76e79846697398294947e-dirty",
-  "takenAt": "2026-11-10T13:08:53Z",
+  "commit": "b0c5281528a149ecdd01732502157b103d7aed51-dirty",
+  "takenAt": "2026-12-31T11:31:58Z",
   "screen": {
     "width": 1080,
     "height": 2280
@@ -39,22 +39,22 @@
       "height": 81
     },
     "calendar-block-0": {
-      "x": 100,
-      "y": 536,
+      "x": 99,
+      "y": 549,
       "width": 304,
-      "height": 344
+      "height": 559
     },
     "calendar-block-1": {
       "x": 417,
-      "y": 1359,
+      "y": 692,
       "width": 304,
-      "height": 273
+      "height": 416
     },
     "calendar-block-2": {
-      "x": 100,
-      "y": 1895,
+      "x": 735,
+      "y": 1348,
       "width": 304,
-      "height": 16
+      "height": 273
     }
   }
 }
