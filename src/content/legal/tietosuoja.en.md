@@ -192,6 +192,26 @@ Of the IP address we usually store only a hash. If sign-in is blocked after too 
 codes, we store the address itself for as long as the block lasts, so that staff can lift
 the block if needed. All of this is deleted within two days at most.
 
+### Error and performance data
+
+When something goes wrong in the app, the app sends us a report so we can fix it. The
+report has the type of error, the error message written into the app's code and where in
+the code it happened, whether the app crashed, and which screen you were on. Nothing you
+type into the app is in these reports.
+
+For each API call the app makes to our server, it also sends the kind of call, the
+response it got and how long it took. This shows us whether the service is working
+normally.
+
+Both error reports and API calls come with the app version, your phone's operating system
+and its version, the device model on Android phones, and a random ID the app creates when
+it's installed.
+
+The server records the same kind of data about its own work. The app's and the server's
+records are joined, so error data can be linked to your account. IP addresses aren't
+stored with this data. It's kept on our own server in Finland and isn't passed on to
+anyone.
+
 ### Question sets
 
 You answer the personality quiz when you create your profile, and its answers affect the
@@ -328,6 +348,7 @@ to nobody. Section 2 says how that question works.
 | Checking photos and preferred names, and removing a photo or name that breaks the terms | Legitimate interest — the safety of our users and proper use of the service |
 | Your safety contact's phone number | Legitimate interest — the user's safety |
 | Sign-in security: limits on login codes, the hashed install ID and the IP address | Legitimate interest — protecting accounts |
+| Error and performance data from the app and the server | Legitimate interest — keeping the service working and fixing faults |
 | Support and investigating misuse | Legitimate interest — proper use of the service |
 
 Date feedback is part of the service we have agreed to provide: it is how Pilke learns
@@ -447,6 +468,7 @@ Finland.
 | No-show reports, including those made in the feedback, and the restrictions that follow from them | 12 months from the report. |
 | Notifications sent, and delivery records for text messages | 90 days. |
 | Sign-in security records: hashes of the install ID and IP address, wrong codes, and blocks | Two days at most. |
+| Error and performance data | 30 days. They aren't deleted with the account, but clear on their own within 30 days. |
 | Login codes. If a code is requested for a number that has no account, we store only a hash of the number. | A code expires after five minutes and is deleted by the following day at the latest. |
 | The email address and the record of accepted terms from a registration that was not finished | Two days at most, if the number is not confirmed. Once it is, they move to the account. |
 | Feedback you send us from the app, and the app version | For the life of the account; deleted with it. A copy is emailed to Pilke's support inbox and deleted from there within 12 months. |
@@ -491,6 +513,9 @@ Two groups remain:
 
 Both are kept for the period set out in section 8, and your name is no longer attached to
 them.
+
+Error and performance data isn't deleted with the account; it clears on its own within 30
+days (section 8).
 
 If you had verified your identity, the verification and the code are deleted, so you can
 later verify a new account with the same identity. A code on the blocklist stays

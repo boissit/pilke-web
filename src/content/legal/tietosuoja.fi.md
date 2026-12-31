@@ -201,6 +201,26 @@ monen väärän koodin vuoksi, tallennamme osoitteen sellaisenaan eston ajaksi, 
 ylläpitäjät voivat tarvittaessa purkaa eston. Kaikki nämä tiedot poistetaan enintään kahden
 vuorokauden kuluessa.
 
+### Virhe- ja suorituskykytiedot
+
+Kun sovelluksessa tapahtuu virhe, sovellus lähettää siitä meille tiedon, jotta voimme
+korjata sen. Tiedossa on virheen tyyppi, sovelluksen ohjelmakoodin oma virheviesti ja
+kohta, jossa virhe tapahtui, sekä se, kaatuiko sovellus ja millä näkymällä olit.
+Sovellukseen kirjoittamaasi tekstiä virhetiedoissa ei ole.
+
+Sovellus kertoo myös jokaisesta palvelimelle tekemästään rajapintakutsusta, millainen
+kutsu oli, mikä vastaus tuli ja kauanko siihen meni. Näin näemme, toimiiko palvelu
+normaalisti.
+
+Sekä virheviestien että rajapintakutsujen mukana ovat sovelluksen versio, puhelimen
+käyttöjärjestelmä ja sen versio, Android-puhelimissa myös laitteen malli, sekä
+satunnainen tunniste, jonka sovellus luo asennuksen yhteydessä.
+
+Palvelin kirjaa samanlaiset tiedot omasta toiminnastaan. Sovelluksen ja palvelimen tiedot
+yhdistyvät toisiinsa, joten virhetiedot ovat yhdistettävissä tiliisi. IP-osoitetta näiden
+tietojen mukana ei tallenneta. Tiedot säilytetään omalla palvelimellamme Suomessa, eikä
+niitä luovuteta eteenpäin.
+
 ### Kysymyssarjat
 
 Persoonallisuuskyselyyn vastaat, kun luot profiilin, ja sen vastaukset vaikuttavat
@@ -339,6 +359,7 @@ kerrota kenellekään. Luvussa 2 kerromme, miten tämä kysymys toimii.
 | Kuvien ja kutsumanimien tarkistus sekä käyttöehtojen vastaisen kuvan tai nimen poistaminen | Oikeutettu etu — käyttäjien turvallisuus ja palvelun asianmukainen käyttö |
 | Luotetun henkilön puhelinnumero | Oikeutettu etu — käyttäjän turvallisuus |
 | Kirjautumisen suojaus: koodien rajoitukset, asennustunnisteen tiiviste ja IP-osoite | Oikeutettu etu — tilien suojaaminen |
+| Virhe- ja suorituskykytiedot sovelluksesta ja palvelimelta | Oikeutettu etu — palvelun toimivuus ja virheiden korjaaminen |
 | Käyttäjätuki ja väärinkäytösten selvitys | Oikeutettu etu — palvelun asianmukainen käyttö |
 
 Treffipalaute kuuluu siihen palveluun, josta olemme sopineet: sen avulla Pilke oppii,
@@ -459,6 +480,7 @@ Suomessa.
 | Ilmoitukset saapumatta jättämisestä, myös palautteessa kerrotut, ja niistä seuraavat rajoitukset | 12 kuukautta ilmoituksesta. |
 | Lähetetyt ilmoitukset ja tekstiviestien lähetystiedot | 90 päivää. |
 | Kirjautumisen suojaustiedot: asennustunnisteen ja IP-osoitteen tiivisteet, väärin kirjoitetut koodit ja estot | Enintään kaksi vuorokautta. |
+| Virhe- ja suorituskykytiedot | 30 päivää. Ne eivät poistu tilin mukana, vaan häviävät itsestään 30 päivän kuluessa. |
 | Kirjautumiskoodit. Jos koodia pyydetään numeroon, jolla ei ole tiliä, tallennamme numerosta vain tiivisteen. | Koodi vanhenee viidessä minuutissa, ja se poistetaan viimeistään seuraavana päivänä. |
 | Kesken jääneen rekisteröitymisen sähköpostiosoite ja merkintä hyväksytyistä ehdoista | Enintään kaksi vuorokautta, jos numeroa ei vahvisteta. Kun numero vahvistetaan, tiedot siirtyvät tilille. |
 | Palaute, jonka lähetät meille sovelluksesta, ja sovelluksen versio | Tilin ajan; poistetaan tilin mukana. Palautteesta lähtee kopio Pilkkeen tuen sähköpostiin, josta se poistetaan 12 kuukauden kuluessa. |
@@ -504,6 +526,9 @@ Kaksi ryhmää jää:
   tai eston jälkeen enää ehdoteta toisillenne.
 
 Molempia säilytetään luvun 8 mukaisen ajan, ja nimesi ei ole niissä enää kiinni.
+
+Virhe- ja suorituskykytiedot eivät poistu tilin mukana, vaan häviävät itsestään 30 päivän
+kuluessa (luku 8).
 
 Jos olit vahvistanut henkilöllisyytesi, vahvistus ja tunniste poistetaan, joten voit
 myöhemmin vahvistaa saman henkilöllisyyden uudelle tilille. Estolistalla oleva tunniste
