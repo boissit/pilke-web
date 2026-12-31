@@ -3,8 +3,8 @@
 # wider than the room beside the sparkle on the page's head card.
 title: "Tietosuoja\u00ADseloste"
 lead: Mitä tietoja käsittelemme sinusta, mihin niitä käytetään ja mitä voit vaatia.
-version: 2026-11-24
-effective: 2026-11-24
+version: 2026-12-31
+effective: 2026-12-31
 draft: false
 ---
 
@@ -30,7 +30,7 @@ Samaan osoitteeseen lähetät myös oikeuksiasi koskevat pyynnöt (luku 11).
 | Tieto | Mihin sitä käytetään |
 | --- | --- |
 | Puhelinnumero | Tunnistaudut sillä. Tilillä ei ole salasanaa, ja kirjautumiskoodi tulee tähän numeroon. |
-| Sähköpostiosoite | Otamme yhteyttä tiliäsi koskevissa asioissa. |
+| Sähköpostiosoite | Lähetämme siihen linkin, jolla vahvistat osoitteen, ja otamme yhteyttä tiliäsi koskevissa asioissa. |
 | Nimimerkki ja valokuva | Näkyvät treffiehdokkaille. |
 | Sukupuoli | Vain jos olet antanut suostumuksen treffiparien etsintään (luku 5). Näkyy treffiehdokkaille. |
 | Syntymäaika | Tarkistamme, että olet täyttänyt 18 vuotta. Muille näytämme vain iän vuosina. |
@@ -201,6 +201,26 @@ monen väärän koodin vuoksi, tallennamme osoitteen sellaisenaan eston ajaksi, 
 ylläpitäjät voivat tarvittaessa purkaa eston. Kaikki nämä tiedot poistetaan enintään kahden
 vuorokauden kuluessa.
 
+### Virhe- ja suorituskykytiedot
+
+Kun sovelluksessa tapahtuu virhe, sovellus lähettää siitä meille tiedon, jotta voimme
+korjata sen. Tiedossa on virheen tyyppi, sovelluksen ohjelmakoodin oma virheviesti ja
+kohta, jossa virhe tapahtui, sekä se, kaatuiko sovellus ja millä näkymällä olit.
+Sovellukseen kirjoittamaasi tekstiä virhetiedoissa ei ole.
+
+Sovellus kertoo myös jokaisesta palvelimelle tekemästään rajapintakutsusta, millainen
+kutsu oli, mikä vastaus tuli ja kauanko siihen meni. Näin näemme, toimiiko palvelu
+normaalisti.
+
+Sekä virheviestien että rajapintakutsujen mukana ovat sovelluksen versio, puhelimen
+käyttöjärjestelmä ja sen versio, Android-puhelimissa myös laitteen malli, sekä
+satunnainen tunniste, jonka sovellus luo asennuksen yhteydessä.
+
+Palvelin kirjaa samanlaiset tiedot omasta toiminnastaan. Sovelluksen ja palvelimen tiedot
+yhdistyvät toisiinsa, joten virhetiedot ovat yhdistettävissä tiliisi. IP-osoitetta näiden
+tietojen mukana ei tallenneta. Tiedot säilytetään omalla palvelimellamme Suomessa, eikä
+niitä luovuteta eteenpäin.
+
 ### Kysymyssarjat
 
 Persoonallisuuskyselyyn vastaat, kun luot profiilin, ja sen vastaukset vaikuttavat
@@ -252,6 +272,11 @@ kutsumanimeä ei voi tallentaa.
 Ylläpitäjä voi poistaa kuvan tai kutsumanimen, joka on käyttöehtojen vastainen. Kerromme
 poistosta sinulle, ja voit lisätä tilalle uuden. Tarkistuksesta tallennamme, mitä se
 merkitsi ja miksi, mallien antamat pisteet sekä ylläpitäjän päätöksen ja sen ajankohdan.
+
+### Betajono
+
+Jos liityt sivustollamme betajonoon, tallennamme sähköpostiosoitteesi ja sen, milloin
+liityit. Käytämme osoitetta vain betakutsuun.
 
 ### Mitä emme kerää
 
@@ -324,6 +349,7 @@ kerrota kenellekään. Luvussa 2 kerromme, miten tämä kysymys toimii.
 | Ilmoitukset kutsuista, saapumisesta ja palautepyynnöistä | Sopimus |
 | Sijaintisi jakaminen treffipaikalla | Suostumus, jonka voit perua lopettamalla jakamisen |
 | Vastaukset kysymyssarjoihin | Suostumus, jonka annat vastaamalla |
+| Betajonon sähköpostiosoite ja betakutsu | Suostumus, jonka annat liittymällä jonoon. Voit perua sen kirjoittamalla luvun 1 osoitteeseen. |
 | Puhelinnumeroiden vaihto treffien jälkeen | Suostumus, jonka annat valitsemalla sen vastauksen |
 | Henkilöllisyyden vahvistus, tunnistusmerkki ja tunnistautuneet ehdotuksissa (luku 2) | Suostumus, jonka annat vahvistusvaiheessa. Tunnistuksen voit perua asetuksista. Henkilötunnuksen käsittely: tietosuojalain 29 § ja sama suostumus |
 | Tunniste ja tieto vahvistuksesta sen jälkeen, kun olet perunut tunnistuksen: yksi tili ihmistä kohden ja porttikiellot | Oikeutettu etu — muiden käyttäjien turvallisuus |
@@ -333,6 +359,7 @@ kerrota kenellekään. Luvussa 2 kerromme, miten tämä kysymys toimii.
 | Kuvien ja kutsumanimien tarkistus sekä käyttöehtojen vastaisen kuvan tai nimen poistaminen | Oikeutettu etu — käyttäjien turvallisuus ja palvelun asianmukainen käyttö |
 | Luotetun henkilön puhelinnumero | Oikeutettu etu — käyttäjän turvallisuus |
 | Kirjautumisen suojaus: koodien rajoitukset, asennustunnisteen tiiviste ja IP-osoite | Oikeutettu etu — tilien suojaaminen |
+| Virhe- ja suorituskykytiedot sovelluksesta ja palvelimelta | Oikeutettu etu — palvelun toimivuus ja virheiden korjaaminen |
 | Käyttäjätuki ja väärinkäytösten selvitys | Oikeutettu etu — palvelun asianmukainen käyttö |
 
 Treffipalaute kuuluu siihen palveluun, josta olemme sopineet: sen avulla Pilke oppii,
@@ -399,19 +426,22 @@ punninnasta selvityksen luvun 1 osoitteesta.
 | Toiset käyttäjät | Sen, mitä luvussa 4 on kuvattu. |
 | Treffiparisi, kun te molemmat niin valitsette | Nimimerkkisi ja puhelinnumerosi, kerran, treffien jälkeen. Tämä on ainoa luovutus, jonka perusteena on suostumuksesi, ja ainoa, jota ei voi ottaa takaisin. |
 | Luotettu henkilösi | Yhden tekstiviestin, jossa on nimimerkkisi, jos painat turvapainiketta. Viestissä ei ole sijaintiasi, treffipaikkaa eikä treffikumppaniasi. |
-| Expo (650 Industries, Inc., Yhdysvallat) | Laitteesi push-tunnisteen ja ilmoituksen sisällön. Expo välittää ilmoituksen edelleen Googlen FCM-palveluun. |
+| Expo (650 Industries, Inc., Yhdysvallat) | Laitteesi push-tunnisteen ja ilmoituksen sisällön. Expo välittää ilmoituksen edelleen Applen APNs-palveluun, jos käytät iPhonea, tai Googlen FCM-palveluun, jos käytät Android-puhelinta. Kun sovellus hakee päivityksiä Expon päivityspalvelusta, Expo saa laitteesi IP-osoitteen, alustan, sovelluksen version ja satunnaisen tunnisteen, jonka sovellus luo päivityksiä varten. |
 | Didit Identity Spain, S.L. (Espanja) | Jos vahvistat henkilöllisyytesi: nimesi, syntymäaikasi ja henkilötunnuksesi tunnistautumisen ajan. Tietojemme mukaan Didit välittää tunnistautumisen Idura ApS:n (Tanska, entinen Criipto) tunnistusvälityspalvelun ja Telia Finland Oyj:n (Suomi) tunnistuksen välityspalvelun kautta pankkiin tai mobiilivarmenteen tarjoajalle. Didit käyttää omia [alihankkijoitaan](https://didit.me/terms/sub-processors/) (luku 2). |
 | GatewayAPI (Tanska) | Puhelinnumeron ja viestin sisällön, kun lähetämme kirjautumiskoodin tai turvaviestin. |
+| PostStack (MICCI, Tanska) | Sähköpostiosoitteesi ja viestin sisällön, kun lähetämme sinulle sähköpostia, esimerkiksi vahvistuslinkin. Jos liityt betajonoon, PostStack säilyttää osoitteesi. Sen kautta kulkevat myös viestit, jotka lähetät osoitteeseen contact@pilke.app, ja ylläpitäjille lähtevät ilmoitukset, kuten turvallisuusilmoitukset ja sovelluksesta lähettämäsi palaute. Palvelimet ovat Suomessa. |
 | OpenFreeMap (Hyperknot Software Kft., Unkari) | Laitteesi IP-osoitteen ja sen, mitä karttaruutuja se pyytää. Pyyntö lähtee laitteeltasi, ei palvelimeltamme. Palvelun oman selosteen mukaan se ei tallenna IP-osoitteita. |
 | Pilkkeen ylläpitäjät | Sen, mitä ylläpitonäkymä näyttää, kun se on tarpeen käyttäjätuen, turvallisuus- tai käytösilmoituksen tai ilmiannon käsittelyn tai kuvien ja kutsumanimien tarkistuksen vuoksi. Jaettuja sijainteja ylläpitonäkymä ei näytä. |
 | Google Play | Sen, mitä sovelluskauppa saa sovelluksen jakelijana. |
+| App Store (Apple) | Sen, mitä sovelluskauppa saa sovelluksen jakelijana. |
 
 Emme myy tietojasi emmekä luovuta niitä markkinointiin.
 
 ## 7. Milloin tiedot siirtyvät Euroopan ulkopuolelle
 
-Push-ilmoitukset kulkevat Expon kautta Yhdysvaltoihin ja sieltä Googlen FCM-palveluun.
-Siirto perustuu Euroopan komission hyväksymiin vakiolausekkeisiin.
+Push-ilmoitukset kulkevat Expon kautta Yhdysvaltoihin ja sieltä Applen APNs- tai Googlen
+FCM-palveluun. Myös päivitysten haku kulkee Expon kautta. Siirrot perustuvat Euroopan
+komission hyväksymiin vakiolausekkeisiin.
 
 Jos vahvistat henkilöllisyytesi, Didit käsittelee tiedot ensisijaisesti ETA-alueella. Sen
 alihankkijoihin kuuluu yhdysvaltalaisia palveluja, joita se käyttää kaikille asiakkailleen,
@@ -432,6 +462,7 @@ Suomessa.
 | Laitteet, joille lähetämme push-ilmoituksia | Ilmoitukset laitteelle lakkaavat, kun sitä ei ole käytetty 90 päivään, ja laitteen tunniste poistetaan, kun sitä ei ole käytetty vuoteen. Lähetämme enintään kymmenelle viimeksi käytetylle laitteellesi. Tunnisteet poistetaan myös tilin mukana. |
 | Kalenterimerkinnät | 31 päivää siitä, kun merkitty aika on päättynyt. Tulevat merkinnät säilyvät tilin ajan, ja kaikki poistetaan tilin mukana. |
 | Vastaukset kysymyssarjoihin | Tilin ajan; poistetaan tilin mukana. |
+| Betajonon sähköpostiosoite | Kunnes Pilke avautuu kaikille, tai siihen asti, kun pyydät poistamaan sen. |
 | Ehdotukset, jotka sinulle on näytetty, ja tieto siitä, kenelle sinua on ehdotettu | 12 kuukautta ehdotuksesta. Kun poistat tilisi, sinulle näytetyt ehdotukset poistetaan heti. |
 | Erittely siitä, miten ehdotuksen ihmiset pisteytettiin (luku 10) | Tilin ajan; poistetaan tilin mukana. |
 | Yhteenveto sinusta ehdotuksia varten: mitä palaute kertoo sinusta ja siitä, mitä arvostat, kopio kyselyvastauksistasi, keitä muita palaute kertoo sinua muistuttaviksi ja kuinka usein sinua on viime aikoina ehdotettu | Tilin ajan; poistetaan tilin mukana. |
@@ -449,6 +480,7 @@ Suomessa.
 | Ilmoitukset saapumatta jättämisestä, myös palautteessa kerrotut, ja niistä seuraavat rajoitukset | 12 kuukautta ilmoituksesta. |
 | Lähetetyt ilmoitukset ja tekstiviestien lähetystiedot | 90 päivää. |
 | Kirjautumisen suojaustiedot: asennustunnisteen ja IP-osoitteen tiivisteet, väärin kirjoitetut koodit ja estot | Enintään kaksi vuorokautta. |
+| Virhe- ja suorituskykytiedot | 30 päivää. Ne eivät poistu tilin mukana, vaan häviävät itsestään 30 päivän kuluessa. |
 | Kirjautumiskoodit. Jos koodia pyydetään numeroon, jolla ei ole tiliä, tallennamme numerosta vain tiivisteen. | Koodi vanhenee viidessä minuutissa, ja se poistetaan viimeistään seuraavana päivänä. |
 | Kesken jääneen rekisteröitymisen sähköpostiosoite ja merkintä hyväksytyistä ehdoista | Enintään kaksi vuorokautta, jos numeroa ei vahvisteta. Kun numero vahvistetaan, tiedot siirtyvät tilille. |
 | Palaute, jonka lähetät meille sovelluksesta, ja sovelluksen versio | Tilin ajan; poistetaan tilin mukana. Palautteesta lähtee kopio Pilkkeen tuen sähköpostiin, josta se poistetaan 12 kuukauden kuluessa. |
@@ -494,6 +526,9 @@ Kaksi ryhmää jää:
   tai eston jälkeen enää ehdoteta toisillenne.
 
 Molempia säilytetään luvun 8 mukaisen ajan, ja nimesi ei ole niissä enää kiinni.
+
+Virhe- ja suorituskykytiedot eivät poistu tilin mukana, vaan häviävät itsestään 30 päivän
+kuluessa (luku 8).
 
 Jos olit vahvistanut henkilöllisyytesi, vahvistus ja tunniste poistetaan, joten voit
 myöhemmin vahvistaa saman henkilöllisyyden uudelle tilille. Estolistalla oleva tunniste

@@ -1,8 +1,8 @@
 ---
 title: Privacy policy
 lead: What we hold about you, what it is used for, and what you can ask us to do.
-version: 2026-11-24
-effective: 2026-11-24
+version: 2026-12-31
+effective: 2026-12-31
 draft: false
 ---
 
@@ -27,7 +27,7 @@ concerning your rights go to the same address (section 11).
 | Data | What it is used for |
 | --- | --- |
 | Phone number | You identify yourself with it. The account has no password, and the login code is sent to this number. |
-| Email address | We contact you about your account. |
+| Email address | We send you a link to confirm it, and we contact you about your account. |
 | Preferred name and photograph | Shown to the people you may go on a date with. |
 | Gender | Only if you have consented to its use for finding dates (section 5). Shown to the people you may go on a date with. |
 | Date of birth | We check that you are 18. Others are shown your age in years only. |
@@ -192,6 +192,26 @@ Of the IP address we usually store only a hash. If sign-in is blocked after too 
 codes, we store the address itself for as long as the block lasts, so that staff can lift
 the block if needed. All of this is deleted within two days at most.
 
+### Error and performance data
+
+When something goes wrong in the app, the app sends us a report so we can fix it. The
+report has the type of error, the error message written into the app's code and where in
+the code it happened, whether the app crashed, and which screen you were on. Nothing you
+type into the app is in these reports.
+
+For each API call the app makes to our server, it also sends the kind of call, the
+response it got and how long it took. This shows us whether the service is working
+normally.
+
+Both error reports and API calls come with the app version, your phone's operating system
+and its version, the device model on Android phones, and a random ID the app creates when
+it's installed.
+
+The server records the same kind of data about its own work. The app's and the server's
+records are joined, so error data can be linked to your account. IP addresses aren't
+stored with this data. It's kept on our own server in Finland and isn't passed on to
+anyone.
+
 ### Question sets
 
 You answer the personality quiz when you create your profile, and its answers affect the
@@ -242,6 +262,11 @@ saved.
 Our staff can remove a photo or a preferred name that breaks the terms. We tell you when we
 do, and you can add a new one. For each check we store what was flagged and why, the scores
 the models gave, and the staff decision and when it was made.
+
+### Beta waitlist
+
+If you join the beta waitlist on our website, we store your email address and when you
+joined. We use it only for your beta invite.
 
 ### What we do not collect
 
@@ -313,6 +338,7 @@ to nobody. Section 2 says how that question works.
 | Notifications about invites, arrivals and feedback requests | Contract |
 | Sharing your location at the venue | Consent, which you can withdraw by stopping sharing |
 | Answers to question sets | Consent, given by answering |
+| Your waitlist email address and the beta invite | Consent, given by joining the waitlist. You can withdraw it by writing to the address in section 1. |
 | Exchanging phone numbers after a date | Consent, given by choosing that answer |
 | Identity verification, the verified badge and verified people in your matches (section 2) | Consent, given at the verification step. You can cancel the verification in Settings. The personal identity code: section 29 of the Data Protection Act and the same consent |
 | The code and the record of verification after you cancel the verification: one account per person, and bans | Legitimate interest — the safety of other users |
@@ -322,6 +348,7 @@ to nobody. Section 2 says how that question works.
 | Checking photos and preferred names, and removing a photo or name that breaks the terms | Legitimate interest — the safety of our users and proper use of the service |
 | Your safety contact's phone number | Legitimate interest — the user's safety |
 | Sign-in security: limits on login codes, the hashed install ID and the IP address | Legitimate interest — protecting accounts |
+| Error and performance data from the app and the server | Legitimate interest — keeping the service working and fixing faults |
 | Support and investigating misuse | Legitimate interest — proper use of the service |
 
 Date feedback is part of the service we have agreed to provide: it is how Pilke learns
@@ -387,19 +414,21 @@ You can ask us for an account of that assessment at the address in section 1.
 | Other users | What section 4 describes. |
 | The person you dated, when you both choose it | Your preferred name and your phone number, once, after the date. This is the only disclosure that rests on your consent, and the only one that cannot be taken back. |
 | Your safety contact | One text message containing your preferred name, if you press the Safety button. It contains no position, no venue and nothing about the person you are meeting. |
-| Expo (650 Industries, Inc., United States) | Your device's push token and the content of the notification. Expo passes the notification on to Google's FCM service. |
+| Expo (650 Industries, Inc., United States) | Your device's push token and the content of the notification. Expo passes the notification on to Apple's APNs service on an iPhone, or to Google's FCM service on Android. When the app checks Expo's update service for updates, Expo receives your device's IP address, its platform, the app version and a random identifier the app creates for updates. |
 | Didit Identity Spain, S.L. (Spain) | If you verify your identity: your name, date of birth and personal identity code, while you sign in. As far as we know, Didit routes the sign-in to your bank or mobile certificate provider through the identification broker Idura ApS (Denmark, formerly Criipto) and Telia Finland Oyj's (Finland) identification broker service. Didit uses its own [sub-processors](https://didit.me/terms/sub-processors/) (section 2). |
 | GatewayAPI (Denmark) | The recipient's phone number and the content of the message, when we send a login code or a safety message. |
+| PostStack (MICCI, Denmark) | Your email address and the content of the message when we email you, for example the confirmation link. If you join the beta waitlist, PostStack stores your address. Messages you send to contact@pilke.app also pass through it, as do the notices sent to our staff, such as safety reports and the feedback you send from the app. Its servers are in Finland. |
 | OpenFreeMap (Hyperknot Software Kft., Hungary) | Your device's IP address and which map tiles it requests. The request comes from your device, not from our server. Its own policy says it does not log IP addresses. |
 | Pilke staff | What the admin view shows, where that is needed for support, to deal with a safety report, a conduct report or an in-app report, or to check photos and preferred names. Shared locations do not appear in the admin view. |
 | Google Play | What the app store receives as the distributor of the app. |
+| App Store (Apple) | What the app store receives as the distributor of the app. |
 
 We do not sell your data and we do not release it for marketing.
 
 ## 7. When data leaves Europe
 
-Push notifications travel through Expo to the United States and on to Google's FCM
-service. The transfer is based on the standard contractual clauses approved by the European
+Push notifications travel through Expo to the United States and on to Apple's APNs or
+Google's FCM service. Update checks go through Expo too. These transfers are based on the standard contractual clauses approved by the European
 Commission.
 
 If you verify your identity, Didit's primary processing is in the EEA. Its sub-processors
@@ -421,6 +450,7 @@ Finland.
 | Devices we send push notifications to | Notifications to a device stop once it has gone unused for 90 days, and its identifier is deleted once it has gone unused for a year. We send to your ten most recently used devices at most. Identifiers are also deleted with your account. |
 | Calendar entries | 31 days from when the marked time ended. Entries still ahead are kept for the life of the account, and all of them are deleted with it. |
 | Answers to question sets | For the life of the account; deleted with it. |
+| Your waitlist email address | Until Pilke opens to everyone, or until you ask us to delete it. |
 | Suggestions shown to you, and the record of whom you were suggested to | 12 months from the suggestion. When you delete your account, the suggestions shown to you are deleted at once. |
 | The breakdown of how the people in a suggestion were scored (section 10) | For the life of the account; deleted with it. |
 | Your matching profile: what feedback says about you and about what you value, a copy of your quiz answers, who feedback suggests is similar to you, and how often you have been suggested lately | For the life of the account; deleted with it. |
@@ -438,6 +468,7 @@ Finland.
 | No-show reports, including those made in the feedback, and the restrictions that follow from them | 12 months from the report. |
 | Notifications sent, and delivery records for text messages | 90 days. |
 | Sign-in security records: hashes of the install ID and IP address, wrong codes, and blocks | Two days at most. |
+| Error and performance data | 30 days. They aren't deleted with the account, but clear on their own within 30 days. |
 | Login codes. If a code is requested for a number that has no account, we store only a hash of the number. | A code expires after five minutes and is deleted by the following day at the latest. |
 | The email address and the record of accepted terms from a registration that was not finished | Two days at most, if the number is not confirmed. Once it is, they move to the account. |
 | Feedback you send us from the app, and the app version | For the life of the account; deleted with it. A copy is emailed to Pilke's support inbox and deleted from there within 12 months. |
@@ -482,6 +513,9 @@ Two groups remain:
 
 Both are kept for the period set out in section 8, and your name is no longer attached to
 them.
+
+Error and performance data isn't deleted with the account; it clears on its own within 30
+days (section 8).
 
 If you had verified your identity, the verification and the code are deleted, so you can
 later verify a new account with the same identity. A code on the blocklist stays
